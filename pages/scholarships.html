@@ -3,97 +3,99 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Scholarships Directory — NUTECH Campus Companion</title>
-  <meta name="description" content="Explore merit-based, need-based, government, and university financial assistance guidance for NUTECH students.">
+  <title>Scholarships — NUTECH Campus Companion</title>
+  <meta name="description" content="Scholarship information cards for NUTECH students covering Merit-Based, Need-Based, Government, and University financial aid.">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+  <!-- NAVIGATION BAR -->
   <header class="site-header">
-    <div class="nav-shell">
-      <div class="nav-bar">
-        <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-              <path d="M2 17l10 5 10-5"></path>
-              <path d="M2 12l10 5 10-5"></path>
-            </svg>
-          </span>
-          <span class="brand-name">NUTECH Campus Companion</span>
-        </a>
-
-        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
-        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+    <div class="container nav-bar">
+      <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
           </svg>
-        </label>
+        </span>
+        <span class="brand-name">NUTECH Campus Companion</span>
+      </a>
 
-        <ul class="nav-menu">
-          <li><a class="nav-link" href="/index.html">Home</a></li>
-          <li><a class="nav-link" href="/pages/lost-found.html">Lost &amp; Found</a></li>
-          <li><a class="nav-link active" href="/pages/scholarships.html">Scholarships</a></li>
-          <li><a class="nav-link" href="/pages/societies.html">Societies</a></li>
-          <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
-          <li><a class="nav-link" href="/pages/contact.html">Contact</a></li>
-        </ul>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
 
-        <div class="nav-actions">
-          <a class="btn btn-glow btn-sm" href="/pages/lost-found.html#report-forms">Report Item</a>
-        </div>
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="/index.html">Home</a></li>
+        <li><a class="nav-link" href="/pages/lost-found.html">Lost &amp; Found</a></li>
+        <li><a class="nav-link active" href="/pages/scholarships.html">Scholarships</a></li>
+        <li><a class="nav-link" href="/pages/societies.html">Student Societies</a></li>
+        <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
+        <li><a class="nav-link" href="/pages/contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-orange btn-sm" href="/pages/lost-found.html#report-forms">Report Item</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container page-hero-inner">
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container page-banner-inner">
         <div>
-          <span class="section-kicker">Financial Assistance Directory</span>
-          <h1>Scholarships &amp; Student Aid</h1>
+          <h1>Scholarships &amp; Financial Assistance</h1>
           <p>
-            Browse Merit-Based, Need-Based, Government, and University financial support pathways maintained in
-            <code>cpp/data/scholarships.txt</code> for clean semester updates.
+            Explore Merit-Based, Need-Based, Government, and University financial support opportunities.
+            All scholarship cards load directly from <code>cpp/data/scholarships.txt</code>.
           </p>
         </div>
-        <a class="btn btn-teal btn-sm" href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Portal</a>
+        <a class="btn btn-orange btn-sm" href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Portal</a>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="feature-banner">
-          <div class="feature-banner-img">
-            <img src="/images/campus-library.jpg" referrerpolicy="no-referrer" alt="University students reviewing academic resources inside campus library">
+        <!-- FEATURE BANNER WITH CAMPUS LIBRARY PHOTO -->
+        <div class="feature-split" style="margin-bottom: 2.25rem;">
+          <div class="feature-split-img">
+            <img src="/images/campus-library.jpg" referrerpolicy="no-referrer" alt="Students studying inside the university library">
           </div>
-          <div class="feature-banner-body">
-            <span class="section-kicker">Verification Advisory</span>
-            <h2>Confirm Official Circulars &amp; Intake Windows</h2>
-            <p>
-              Scholarship criteria, tuition coverage, and submission deadlines are published each academic cycle by
-              the NUTECH Financial Aid Office, HEC, and provincial endowment funds. Always verify current intake
-              notices on the official portals below before preparing applications.
+          <div class="feature-split-body">
+            <span class="section-tag">Important Advisory</span>
+            <h2 class="section-title" style="font-size: 1.55rem;">Check Official University Circulars</h2>
+            <p style="color: var(--text-muted); margin: 0;">
+              Scholarship deadlines, tuition fee policies, and selection rules change each academic cycle.
+              Always confirm active dates directly with the NUTECH Student Financial Aid Office or through
+              the verified official portal links listed on each card below.
             </p>
           </div>
         </div>
 
+        <!-- SCHOLARSHIP SEARCH & CATEGORY FILTER -->
         <form class="filter-bar" action="/pages/scholarships.html" method="GET" style="grid-template-columns: 1.5fr 1fr auto auto;">
           <div class="form-group">
             <label class="form-label" for="schol-search">Search Scholarships</label>
             <input class="form-control" type="search" id="schol-search" name="search" value="<!--CPP_SCHOLARSHIP_SEARCH-->" placeholder="Search by name, provider, or keyword...">
           </div>
           <div class="form-group">
-            <label class="form-label" for="schol-type">Scholarship Category</label>
+            <label class="form-label" for="schol-type">Category</label>
             <select class="form-control" id="schol-type" name="type">
               <!--CPP_SCHOLARSHIP_OPTIONS-->
             </select>
           </div>
-          <button class="btn btn-glow" type="submit">Search</button>
-          <a class="btn btn-glass" href="/pages/scholarships.html">Reset</a>
+          <button class="btn btn-royal" type="submit">Filter</button>
+          <a class="btn btn-secondary" href="/pages/scholarships.html">Reset</a>
         </form>
 
+        <!-- C++ injects scholarship information cards here -->
         <div class="records-grid">
           <!--CPP_SCHOLARSHIP_LIST-->
         </div>
@@ -101,36 +103,37 @@
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
           <h3 class="footer-title">NUTECH Campus Companion</h3>
           <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
-            Centralized student portal for National University of Technology (NUTECH), Islamabad.
+            A first-semester university portal project created for NUTECH Islamabad students using HTML5, CSS3, and C++.
           </p>
         </div>
         <div>
-          <h3 class="footer-title">Portal Modules</h3>
+          <h3 class="footer-title">Portal Pages</h3>
           <ul class="footer-links">
             <li><a href="/index.html">Home</a></li>
-            <li><a href="/pages/lost-found.html">Lost &amp; Found Hub</a></li>
-            <li><a href="/pages/scholarships.html">Scholarship Directory</a></li>
+            <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
+            <li><a href="/pages/scholarships.html">Scholarships</a></li>
             <li><a href="/pages/societies.html">Student Societies</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Project &amp; University</h3>
+          <h3 class="footer-title">Project &amp; Campus</h3>
           <ul class="footer-links">
             <li><a href="/pages/team.html">Our Team</a></li>
-            <li><a href="/pages/contact.html">Contact &amp; About</a></li>
+            <li><a href="/pages/contact.html">Contact Us</a></li>
             <li><a href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Website</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
-        <span>Built strictly with HTML5, CSS3 &amp; C++</span>
+        <span>HTML5 + CSS3 + C++ (&lt;fstream&gt;)</span>
       </div>
     </div>
   </footer>

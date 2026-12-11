@@ -1,107 +1,91 @@
 # NUTECH Campus Companion
 
-**Centralized Student Portal for National University of Technology (NUTECH), Islamabad**  
-Developed by **BS Data Science — 1st Semester** students using **HTML5**, **CSS3**, and **C++ (`<fstream>`)** only.
+**A First-Semester University Project — National University of Technology (NUTECH), Islamabad**  
+Developed by **BS Data Science (1st Semester)** students using **HTML5**, **CSS3**, and **C++** only.
 
 ---
 
-## 1. Technology Stack (Strict Scope)
+## 1. Simple Technologies Used
 
-This project intentionally uses **zero JavaScript, zero React/Node.js, and zero SQL databases**:
+- **HTML5**: Basic semantic tags (`<header>`, `<main>`, `<section>`, `<article>`, `<form>`, `<footer>`) with built-in field validation (`required`, `minlength`, `type="email"`, `type="date"`).
+- **CSS3**: Beginner-friendly CSS variables (`--navy`, `--royal-blue`, `--cyan`, `--orange`), Flexbox, CSS Grid, rounded cards, simple hover effects, and smooth CSS transitions.
+- **C++17**: Basic programming concepts taught in 1st semester:
+  - `struct` (`LostFoundItem`, `Scholarship`, `SocietyRegistration`)
+  - Arrays & `for`/`while` loops
+  - `if/else` & `switch` statements
+  - Modular functions across `.cpp` files
+  - `<fstream>` (`ifstream` and `ofstream`) to store permanent records in `.txt` files
 
-- **HTML5**: Semantic page layout, native form validation (`required`, `minlength`, `type="email"`, `type="date"`), and inline SVG icons.
-- **CSS3**: Responsive Flexbox & CSS Grid layouts, custom color tokens, transitions, and a zero-JavaScript mobile navigation drawer.
-- **C++17**: Modular backend logic using `struct`, arrays, loops, `if/else`, `switch`, functions, `<fstream>` permanent `.txt` file persistence, plus a built-in HTTP/CGI server (`PORT` default `3000`) and interactive terminal menu (`--cli`).
+**Strictly Excluded**: No React, no JavaScript, no Bootstrap, no Tailwind, no Python, no PHP, no Node.js, and no SQL databases.
 
 ---
 
-## 2. Project Folder Structure
+## 2. Project File Structure
 
 ```text
 nutech-campus-companion/
-├── index.html                  # Homepage (Hero, Live C++ Stats, Notice Board)
-├── style.css                   # Responsive CSS3 Design System
+├── index.html                  # Home page ("Your Campus. Your Community.")
+├── style.css                   # Commented CSS3 stylesheet (Navy, Royal Blue, Cyan, Orange)
 ├── pages/
 │   ├── lost-found.html         # Lost & Found reporting forms + Search/Filter
-│   ├── scholarships.html       # Scholarship directory + Category/Keyword filter
-│   ├── societies.html          # IEEE, Sports, Media & Literary societies + Join form
-│   ├── team.html               # 6 BS Data Science (1st Semester) team cards
-│   └── contact.html            # Project overview + Contact inquiry form
-├── images/
-│   ├── nutech-campus.jpg       # Campus hero image
-│   ├── campus-library.jpg      # Library showcase image
-│   └── campus-ieee.jpg         # Student society showcase image
+│   ├── scholarships.html       # Scholarship information cards + Filter
+│   ├── societies.html          # IEEE, Sports, Media & Literary cards + Registration form
+│   ├── team.html               # 6 BS Data Science (1st Semester) member cards
+│   └── contact.html            # Project overview + Contact form
+├── images/                     # Campus & society photos
 ├── cpp/
-│   ├── campus_companion.h      # Shared structs, constants, function prototypes
-│   ├── main.cpp                # HTTP/CGI server, template markers & CLI main menu
-│   ├── lost_found.cpp          # Lost & Found file read/write & HTML card generator
+│   ├── campus_companion.h      # Shared structs, constants & function declarations
+│   ├── main.cpp                # HTTP/CGI server, HTML template injection & CLI menu
+│   ├── lost_found.cpp          # Lost & Found file read/write & card rendering
 │   ├── scholarships.cpp        # Scholarship directory loader & search/filter
-│   ├── societies.cpp           # Society registrations, counts & contact saver
+│   ├── societies.cpp           # Society registrations, counts & contact form saver
 │   └── data/
-│       ├── lost_found.txt      # Pipe-delimited Lost & Found records
-│       ├── scholarships.txt    # Editable Scholarship programs directory
-│       ├── societies.txt       # Student society registration records
-│       └── contact.txt         # Submitted contact form messages
+│       ├── lost_found.txt      # Saved Lost & Found records
+│       ├── scholarships.txt    # Editable Scholarship entries
+│       ├── societies.txt       # Saved Society registrations
+│       └── contact.txt         # Saved Contact messages
 └── README.md
 ```
 
 ---
 
-## 3. How Frontend HTML5 Communicates with C++
+## 3. How HTML5 Connects to C++ (Easy to Explain in Viva)
 
-1. **Dynamic Page Injection (`GET`)**:  
-   When the browser requests `/index.html`, `/pages/lost-found.html`, `/pages/scholarships.html`, `/pages/societies.html`, or `/pages/contact.html`, the C++ server (`cpp/main.cpp`) reads the `.txt` data files via `<fstream>`, generates HTML blocks (live counts, filtered cards, recent notices, registration table), and injects them at comment markers such as `<!--CPP_STATS-->` and `<!--CPP_LOST_FOUND_LIST-->`.
-2. **Form Submissions (`POST`)**:  
-   HTML5 forms submit standard URL-encoded data directly to C++ routes:
-   - `/cgi-bin/lost_found` → validates inputs, sanitizes delimiters, appends a new line to `cpp/data/lost_found.txt`, and redirects back with a confirmation banner.
-   - `/cgi-bin/societies` → appends student interest registration to `cpp/data/societies.txt`.
-   - `/cgi-bin/contact` → appends inquiry messages to `cpp/data/contact.txt`.
-3. **Search & Filtering (`GET`)**:  
-   Filter forms append query parameters (e.g., `?search=calculator&category=Electronics&type=Lost`) handled directly in C++ without any client-side JavaScript.
+1. **Dynamic HTML Markers (`GET`)**:  
+   When you open a page (for example `/index.html` or `/pages/lost-found.html`), C++ reads the HTML file, reads the `.txt` records using `std::ifstream`, builds HTML cards/tables, and replaces comment placeholders like `<!--CPP_STATS-->` and `<!--CPP_LOST_FOUND_LIST-->`.
+2. **Saving Form Data (`POST`)**:  
+   When a student submits a form (`action="/cgi-bin/lost_found"`, `/cgi-bin/societies`, or `/cgi-bin/contact`), C++ reads the submitted text, validates required fields, appends a new line to the `.txt` file using `std::ofstream(..., std::ios::app)`, and redirects back with a confirmation banner.
+3. **Filtering Records (`GET`)**:  
+   Search bars send URL query parameters (such as `?search=calculator&category=Electronics`) that C++ filters inside a `for` loop without needing any JavaScript.
 
 ---
 
-## 4. Compiling & Running in VS Code / Terminal
+## 4. How to Compile & Run in VS Code
 
-### Prerequisites
-- **Linux / macOS**: `g++` (GCC 9+ or Clang)
-- **Windows**: MinGW-w64 (`g++` installed and added to `PATH`), or WSL Ubuntu. *(Note: the socket HTTP server in `cpp/main.cpp` uses POSIX sockets `<sys/socket.h>`; on Windows run inside WSL/Linux or compile CLI mode directly.)*
-
-### Step 1: Open in VS Code
-1. Open the project folder in **Visual Studio Code**.
-2. Open the integrated terminal (`Ctrl + \`` or `Terminal -> New Terminal`).
-
-### Step 2: Compile the C++ Application
+### Step 1: Compile with `g++`
+Open the VS Code terminal (`Ctrl + \``) inside the project folder and run:
 ```bash
 g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion
 ```
 
-### Step 3A: Run the Web Portal Server (HTML5 + CSS3 + C++)
+### Step 2: Run the Website Server
 ```bash
 ./cpp/campus_companion
 ```
-Then open your browser and visit:
+Open your browser and go to:
 ```text
 http://localhost:3000
 ```
 
-### Step 3B: Run the C++ Terminal CLI Mode
-You can also interact with Lost & Found, Scholarships, and Societies directly in the terminal using the built-in `switch`-case menu:
+### Step 3: Optional Terminal CLI Mode
+To test the menu-driven `switch`-case C++ program directly in the terminal:
 ```bash
 ./cpp/campus_companion --cli
 ```
 
 ---
 
-## 5. Updating Data & Team Photos
-
-- **Scholarships**: Edit `cpp/data/scholarships.txt` using the pipe (`|`) format:  
-  `ID|Title|Category|Provider|Description|Eligibility|Documents|Instructions|VerifiedURL`
-- **Team Member Photos**: Add portrait images inside `images/` and replace the `<div class="team-photo-slot">...</div>` inside `pages/team.html` with `<img src="/images/member.jpg" alt="Member Name">`.
-
----
-
-## 6. Project Team (BS Data Science — 1st Semester, NUTECH Islamabad)
+## 5. Project Team (BS Data Science — 1st Semester, NUTECH Islamabad)
 
 1. Muhammad Hanzala
 2. Maisam Abbas Baig

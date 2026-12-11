@@ -4,6 +4,7 @@
 #include <csignal>
 #include <cstdlib>
 #include <cstring>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <netinet/in.h>
@@ -676,10 +677,64 @@ static void runCliMenu() {
     }
 }
 
+// ============================================================
+// 5. STATIC DIST EXPORT FOR VERCEL DEPLOYMENT (--export dist)
+// ============================================================
+
+static bool writeStringToFile(const std::string& path, const std::string& content) {
+    std::ofstream out(path, std::ios::binary);
+    if (!out.is_open()) {
+        return false;
+    }
+    out.write(content.data(), static_cast<std::streamsize>(content.size()));
+    out.close();
+    return true;
+}
+
+static int exportStaticDist(const std::string& outDir) {
+    namespace fs = std::filesystem;
+    std::error_code ec;
+
+    fs::create_directories(outDir + "/pages", ec);
+    fs::create_directories(outDir + "/images", ec);
+
+    if (!writeStringToFile(outDir + "/index.html", renderHomePage()) ||
+        !writeStringToFile(outDir + "/pages/lost-found.html", renderLostFoundPage("")) ||
+        !writeStringToFile(outDir + "/pages/scholarships.html", renderScholarshipsPage("")) ||
+        !writeStringToFile(outDir + "/pages/societies.html", renderSocietiesPage("")) ||
+        !writeStringToFile(outDir + "/pages/contact.html", renderContactPage(""))) {
+        std::cerr << "Error writing rendered HTML pages to " << outDir << "\n";
+        return 1;
+    }
+
+    fs::copy_file("pages/team.html", outDir + "/pages/team.html",
+                  fs::copy_options::overwrite_existing, ec);
+    fs::copy_file("style.css", outDir + "/style.css",
+                  fs::copy_options::overwrite_existing, ec);
+
+    if (fs::exists("images", ec)) {
+        for (const auto& entry : fs::directory_iterator("images", ec)) {
+            if (entry.is_regular_file()) {
+                fs::copy_file(entry.path(),
+                              fs::path(outDir) / "images" / entry.path().filename(),
+                              fs::copy_options::overwrite_existing, ec);
+            }
+        }
+    }
+
+    std::cout << "Exported static site into " << outDir << "/ successfully.\n";
+    return 0;
+}
+
 int main(int argc, char* argv[]) {
     if (argc > 1 && std::string(argv[1]) == "--cli") {
         runCliMenu();
         return 0;
+    }
+
+    if (argc > 1 && std::string(argv[1]) == "--export") {
+        std::string outDir = (argc > 2) ? argv[2] : "dist";
+        return exportStaticDist(outDir);
     }
 
     int port = 3000;

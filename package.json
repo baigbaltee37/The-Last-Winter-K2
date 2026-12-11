@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion && ./cpp/campus_companion",
     "start": "./cpp/campus_companion",
-    "build": "g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion",
-    "clean": "rm -f cpp/campus_companion",
+    "build": "if command -v g++ >/dev/null 2>&1; then g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion && ./cpp/campus_companion --export dist; elif [ -x ./cpp/campus_companion ]; then ./cpp/campus_companion --export dist; else mkdir -p dist/pages dist/images && cp index.html style.css dist/ && cp -r pages/* dist/pages/ && cp -r images/* dist/images/; fi",
+    "clean": "rm -rf cpp/campus_companion dist",
     "lint": "g++ -std=c++17 -Wall -Wextra -fsyntax-only cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp"
   }
 }

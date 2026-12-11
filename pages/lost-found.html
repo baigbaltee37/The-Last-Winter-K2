@@ -3,84 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lost &amp; Found Hub — NUTECH Campus Companion</title>
-  <meta name="description" content="Report lost belongings, log found items, and search active NUTECH campus records powered by C++.">
+  <title>Lost &amp; Found — NUTECH Campus Companion</title>
+  <meta name="description" content="Report lost belongings or found items and search records stored by C++ at NUTECH Islamabad.">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+  <!-- NAVIGATION BAR -->
   <header class="site-header">
-    <div class="nav-shell">
-      <div class="nav-bar">
-        <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-              <path d="M2 17l10 5 10-5"></path>
-              <path d="M2 12l10 5 10-5"></path>
-            </svg>
-          </span>
-          <span class="brand-name">NUTECH Campus Companion</span>
-        </a>
-
-        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
-        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+    <div class="container nav-bar">
+      <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
           </svg>
-        </label>
+        </span>
+        <span class="brand-name">NUTECH Campus Companion</span>
+      </a>
 
-        <ul class="nav-menu">
-          <li><a class="nav-link" href="/index.html">Home</a></li>
-          <li><a class="nav-link active" href="/pages/lost-found.html">Lost &amp; Found</a></li>
-          <li><a class="nav-link" href="/pages/scholarships.html">Scholarships</a></li>
-          <li><a class="nav-link" href="/pages/societies.html">Societies</a></li>
-          <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
-          <li><a class="nav-link" href="/pages/contact.html">Contact</a></li>
-        </ul>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
 
-        <div class="nav-actions">
-          <a class="btn btn-glow btn-sm" href="#report-forms">Report Item</a>
-        </div>
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="/index.html">Home</a></li>
+        <li><a class="nav-link active" href="/pages/lost-found.html">Lost &amp; Found</a></li>
+        <li><a class="nav-link" href="/pages/scholarships.html">Scholarships</a></li>
+        <li><a class="nav-link" href="/pages/societies.html">Student Societies</a></li>
+        <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
+        <li><a class="nav-link" href="/pages/contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-orange btn-sm" href="#report-forms">Report Item</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container page-hero-inner">
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container page-banner-inner">
         <div>
-          <span class="section-kicker">Campus Recovery Network</span>
-          <h1>Lost &amp; Found Gallery</h1>
+          <h1>Campus Lost &amp; Found</h1>
           <p>
-            Submit lost belongings or log found items across NUTECH classrooms, labs, library, and cafeteria.
-            Reports validate and persist permanently inside <code>cpp/data/lost_found.txt</code>.
+            Submit lost belongings or log found items across NUTECH classrooms, labs, and library.
+            Every report is saved permanently inside <code>cpp/data/lost_found.txt</code> using C++.
           </p>
         </div>
-        <a class="btn btn-teal btn-sm" href="#records-list">Browse Item Gallery</a>
+        <a class="btn btn-orange btn-sm" href="#records-list">Browse Submitted Items</a>
       </div>
     </section>
 
     <section class="section" id="report-forms">
       <div class="container">
+        <!-- C++ displays success or error messages here after form submission -->
         <!--CPP_FEEDBACK_BANNER-->
 
         <div class="section-header">
           <div>
-            <span class="section-kicker">Submit a Report</span>
-            <h2 class="section-title">Report Lost or Found Belongings</h2>
+            <span class="section-tag">Step 1 &middot; Submit a Report</span>
+            <h2 class="section-title">Report Lost or Found Items</h2>
             <p class="section-subtitle">
-              Fill out the matching form below with location and contact details so fellow students can return or claim items quickly.
+              Fill out the matching form below. Required fields help students identify and return items quickly.
             </p>
           </div>
         </div>
 
+        <!-- TWO SIDE-BY-SIDE FORMS: LOST ITEM & FOUND ITEM -->
         <div class="two-col-forms">
+          <!-- Lost Item Form (POSTs to C++ handler /cgi-bin/lost_found) -->
           <article class="form-card">
             <div class="form-card-head">
               <h2>Report Lost Item</h2>
-              <span class="status-tag status-lost">Lost Report</span>
+              <span class="status-tag status-lost">Lost</span>
             </div>
             <form action="/cgi-bin/lost_found" method="POST">
               <input type="hidden" name="reportType" value="Lost">
@@ -94,7 +96,7 @@
                   <input class="form-control" type="text" id="lost-itemName" name="itemName" required minlength="2" placeholder="e.g., Scientific Calculator">
                 </div>
                 <div class="form-group">
-                  <label class="form-label" for="lost-category">Item Category *</label>
+                  <label class="form-label" for="lost-category">Category *</label>
                   <select class="form-control" id="lost-category" name="category" required>
                     <option value="">Select category</option>
                     <option value="Electronics">Electronics</option>
@@ -118,20 +120,21 @@
                   <input class="form-control" type="text" id="lost-contactInfo" name="contactInfo" required minlength="3" placeholder="University email or phone">
                 </div>
                 <div class="form-group full">
-                  <label class="form-label" for="lost-description">Item Description *</label>
-                  <textarea class="form-control" id="lost-description" name="description" required minlength="8" placeholder="Color, brand, stickers, or identifying marks..."></textarea>
+                  <label class="form-label" for="lost-description">Description *</label>
+                  <textarea class="form-control" id="lost-description" name="description" required minlength="8" placeholder="Color, brand, stickers, or identifying features..."></textarea>
                 </div>
                 <div class="form-group full">
-                  <button class="btn btn-glow" type="submit">Submit Lost Item Report</button>
+                  <button class="btn btn-orange" type="submit">Submit Lost Item</button>
                 </div>
               </div>
             </form>
           </article>
 
+          <!-- Found Item Form (POSTs to C++ handler /cgi-bin/lost_found) -->
           <article class="form-card">
             <div class="form-card-head">
               <h2>Report Found Item</h2>
-              <span class="status-tag status-found">Found Report</span>
+              <span class="status-tag status-found">Found</span>
             </div>
             <form action="/cgi-bin/lost_found" method="POST">
               <input type="hidden" name="reportType" value="Found">
@@ -145,7 +148,7 @@
                   <input class="form-control" type="text" id="found-itemName" name="itemName" required minlength="2" placeholder="e.g., NUTECH Student ID Card">
                 </div>
                 <div class="form-group">
-                  <label class="form-label" for="found-category">Item Category *</label>
+                  <label class="form-label" for="found-category">Category *</label>
                   <select class="form-control" id="found-category" name="category" required>
                     <option value="">Select category</option>
                     <option value="Electronics">Electronics</option>
@@ -169,24 +172,25 @@
                   <input class="form-control" type="text" id="found-contactInfo" name="contactInfo" required minlength="3" placeholder="Email, phone, or Student Affairs Desk">
                 </div>
                 <div class="form-group full">
-                  <label class="form-label" for="found-description">Item Description *</label>
-                  <textarea class="form-control" id="found-description" name="description" required minlength="8" placeholder="Describe visible features without exposing sensitive ID numbers..."></textarea>
+                  <label class="form-label" for="found-description">Description *</label>
+                  <textarea class="form-control" id="found-description" name="description" required minlength="8" placeholder="Describe visible features without sharing private ID numbers..."></textarea>
                 </div>
                 <div class="form-group full">
-                  <button class="btn btn-teal" type="submit">Submit Found Item Report</button>
+                  <button class="btn btn-cyan" type="submit">Submit Found Item</button>
                 </div>
               </div>
             </form>
           </article>
         </div>
 
+        <!-- SEARCH & FILTER DIRECTORY -->
         <div id="records-list">
           <div class="section-header">
             <div>
-              <span class="section-kicker">Search Directory</span>
-              <h2 class="section-title">Active Item Gallery</h2>
+              <span class="section-tag">Step 2 &middot; Search Records</span>
+              <h2 class="section-title">Submitted Lost &amp; Found Items</h2>
               <p class="section-subtitle">
-                Filter submitted items by keyword, category, or Lost/Found status directly via the C++ backend.
+                Filter items by keyword, category, or report type using standard HTML GET parameters handled by C++.
               </p>
             </div>
           </div>
@@ -208,10 +212,11 @@
                 <!--CPP_TYPE_OPTIONS-->
               </select>
             </div>
-            <button class="btn btn-glow" type="submit">Filter</button>
-            <a class="btn btn-glass" href="/pages/lost-found.html#records-list">Clear</a>
+            <button class="btn btn-royal" type="submit">Search</button>
+            <a class="btn btn-secondary" href="/pages/lost-found.html#records-list">Clear</a>
           </form>
 
+          <!-- C++ injects all matching Lost & Found item cards here -->
           <div class="records-grid">
             <!--CPP_LOST_FOUND_LIST-->
           </div>
@@ -220,36 +225,37 @@
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
           <h3 class="footer-title">NUTECH Campus Companion</h3>
           <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
-            Centralized student portal for National University of Technology (NUTECH), Islamabad.
+            A first-semester university portal project created for NUTECH Islamabad students using HTML5, CSS3, and C++.
           </p>
         </div>
         <div>
-          <h3 class="footer-title">Portal Modules</h3>
+          <h3 class="footer-title">Portal Pages</h3>
           <ul class="footer-links">
             <li><a href="/index.html">Home</a></li>
-            <li><a href="/pages/lost-found.html">Lost &amp; Found Hub</a></li>
-            <li><a href="/pages/scholarships.html">Scholarship Directory</a></li>
+            <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
+            <li><a href="/pages/scholarships.html">Scholarships</a></li>
             <li><a href="/pages/societies.html">Student Societies</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Project &amp; University</h3>
+          <h3 class="footer-title">Project &amp; Campus</h3>
           <ul class="footer-links">
             <li><a href="/pages/team.html">Our Team</a></li>
-            <li><a href="/pages/contact.html">Contact &amp; About</a></li>
+            <li><a href="/pages/contact.html">Contact Us</a></li>
             <li><a href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Website</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
-        <span>Built strictly with HTML5, CSS3 &amp; C++</span>
+        <span>HTML5 + CSS3 + C++ (&lt;fstream&gt;)</span>
       </div>
     </div>
   </footer>
