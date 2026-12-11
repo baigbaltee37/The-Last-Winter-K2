@@ -1,0 +1,4 @@
+1|IEEE Society|Muhammad Ali|NUTECH-24-DS-012|ali.ds@student.nutech.edu.pk|Embedded Systems & Python Workshops
+2|Sports Society|Saad Mahmood|NUTECH-24-CS-041|saad.cs@student.nutech.edu.pk|Inter-Departmental Futsal & Cricket
+3|Media Society|Fatima Zahra|NUTECH-24-AI-009|fatima.ai@student.nutech.edu.pk|Campus Event Photography & Editing
+4|Literary Society|Usama Khan|NUTECH-24-EE-027|usama.ee@student.nutech.edu.pk|Parliamentary Debates & Technical Writing

@@ -1,29 +1,305 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CAMPUS PULSE — Student Experience Reporter</title>
-    <meta
-      name="description"
-      content="CAMPUS PULSE — Your Campus. Your Voice. Your Impact. Student facility reporting, live issue tracking, and university operations portal for NUTECH University."
-    />
-    <meta property="og:title" content="CAMPUS PULSE — Student Experience Reporter" />
-    <meta
-      property="og:description"
-      content="Report campus issues, support peer priorities, and track verified resolutions across NUTECH University."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body class="bg-[#F5F7FB] text-[#101B35] antialiased selection:bg-[#356DFF]/15 selection:text-[#101B35]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUTECH Campus Companion — The Future of Campus Life</title>
+  <meta name="description" content="Futuristic student hub for National University of Technology (NUTECH), Islamabad featuring Lost &amp; Found, Scholarships, and Student Societies.">
+  <meta property="og:title" content="NUTECH Campus Companion — The Future of Campus Life">
+  <meta property="og:description" content="Centralized NUTECH Islamabad student portal built by BS Data Science (1st Semester) students using HTML5, CSS3, and C++.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="nav-bar">
+        <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </span>
+          <span class="brand-name">NUTECH Campus Companion</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </label>
+
+        <ul class="nav-menu">
+          <li><a class="nav-link active" href="/index.html">Home</a></li>
+          <li><a class="nav-link" href="/pages/lost-found.html">Lost &amp; Found</a></li>
+          <li><a class="nav-link" href="/pages/scholarships.html">Scholarships</a></li>
+          <li><a class="nav-link" href="/pages/societies.html">Societies</a></li>
+          <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
+          <li><a class="nav-link" href="/pages/contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="btn btn-glow btn-sm" href="/pages/lost-found.html#report-forms">Report Item</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-cinema">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="/images/hero-campus.jpg" referrerpolicy="no-referrer" alt="">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">NUTECH Islamabad &middot; The Future of Campus Life</span>
+          <h1 class="hero-title">
+            YOUR CAMPUS.
+            <span class="hero-highlight">YOUR WORLD.</span>
+          </h1>
+          <p class="hero-lead">
+            One intelligent student hub for National University of Technology (NUTECH). Report lost belongings,
+            discover verified scholarship pathways, and connect with campus societies &mdash; backed by C++ file storage.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-glow" href="/pages/lost-found.html">Explore Lost &amp; Found</a>
+            <a class="btn btn-glass" href="/pages/scholarships.html">View Scholarships</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-block">
+              <span class="hero-meta-label">Institution</span>
+              <span class="hero-meta-value">NUTECH, Sector I-12, Islamabad</span>
+            </div>
+            <div class="hero-meta-block">
+              <span class="hero-meta-label">Built By</span>
+              <span class="hero-meta-value">BS Data Science &middot; 1st Semester</span>
+            </div>
+            <div class="hero-meta-block">
+              <span class="hero-meta-label">Core Engine</span>
+              <span class="hero-meta-value">HTML5 + CSS3 + C++ (&lt;fstream&gt;)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-float-stage" aria-label="Featured Campus Portals">
+          <a class="float-glass-card" href="/pages/lost-found.html">
+            <div class="float-card-left">
+              <span class="float-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </span>
+              <div>
+                <h2 class="float-card-title">Lost &amp; Found</h2>
+                <p class="float-card-sub">Search &amp; submit campus item reports</p>
+              </div>
+            </div>
+            <div class="float-card-metric">
+              <span class="float-card-num"><!--CPP_LF_COUNT--></span>
+              <span class="float-card-unit">Reports</span>
+            </div>
+          </a>
+
+          <a class="float-glass-card" href="/pages/scholarships.html">
+            <div class="float-card-left">
+              <span class="float-card-icon blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <div>
+                <h2 class="float-card-title">Scholarships</h2>
+                <p class="float-card-sub">Merit, need &amp; government aid guides</p>
+              </div>
+            </div>
+            <div class="float-card-metric">
+              <span class="float-card-num"><!--CPP_SCHOL_COUNT--></span>
+              <span class="float-card-unit">Programs</span>
+            </div>
+          </a>
+
+          <a class="float-glass-card" href="/pages/societies.html">
+            <div class="float-card-left">
+              <span class="float-card-icon teal" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <div>
+                <h2 class="float-card-title">Societies</h2>
+                <p class="float-card-sub">IEEE, Sports, Media &amp; Literary clubs</p>
+              </div>
+            </div>
+            <div class="float-card-metric">
+              <span class="float-card-num"><!--CPP_SOC_REG_COUNT--></span>
+              <span class="float-card-unit">Signups</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Live C++ Portal Statistics">
+      <div class="container">
+        <!--CPP_STATS-->
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Campus Architecture</span>
+            <h2 class="section-title">Designed for speed, clarity, and real student utility</h2>
+            <p class="section-subtitle">
+              Every portal module reads and writes structured records through C++ file streams without external databases.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-featured">
+            <div class="bento-media">
+              <img src="/images/nutech-campus.jpg" referrerpolicy="no-referrer" alt="NUTECH campus buildings and student courtyard">
+            </div>
+            <div class="bento-body">
+              <div>
+                <span class="bento-index">01 / LOST &amp; FOUND HUB</span>
+                <h3 class="bento-title">Recover belongings across labs, halls &amp; libraries</h3>
+                <p class="bento-desc">
+                  Post lost or found items with exact campus locations and contact details, or filter active reports
+                  by keyword and item category directly via C++.
+                </p>
+              </div>
+              <a class="bento-link" href="/pages/lost-found.html">Open Lost &amp; Found Hub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-tall">
+            <div class="bento-media">
+              <img src="/images/campus-library.jpg" referrerpolicy="no-referrer" alt="NUTECH university students collaborating inside the campus library">
+            </div>
+            <div class="bento-body">
+              <div>
+                <span class="bento-index">02 / SCHOLARSHIP DIRECTORY</span>
+                <h3 class="bento-title">Financial assistance &amp; verified portals</h3>
+                <p class="bento-desc">
+                  Review eligibility notes, required documents, and direct links for NUTECH, HEC, PEEF, and public programs.
+                </p>
+              </div>
+              <a class="bento-link" href="/pages/scholarships.html">Explore Scholarships &rarr;</a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-wide">
+            <div class="bento-media">
+              <img src="/images/society-ieee.jpg" referrerpolicy="no-referrer" alt="University engineering and data science students working in a tech lab">
+            </div>
+            <div class="bento-body">
+              <div>
+                <span class="bento-index">03 / STUDENT SOCIETIES &amp; CLUBS</span>
+                <h3 class="bento-title">IEEE, Sports, Media &amp; Literary communities</h3>
+                <p class="bento-desc">
+                  Discover hands-on workshops, sports tournaments, media coverage, and debate stages. Register your
+                  interest directly into <code>cpp/data/societies.txt</code> and inspect live signup counts per society.
+                </p>
+              </div>
+              <a class="bento-link" href="/pages/societies.html">Browse All Societies &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container home-split">
+        <div class="glass-panel">
+          <div class="section-header" style="margin-bottom: 1.35rem;">
+            <div>
+              <span class="section-kicker">Campus Notice Feed</span>
+              <h2 class="section-title" style="font-size: 1.6rem;">Recent Lost &amp; Found Updates</h2>
+            </div>
+            <a class="btn btn-glass btn-sm" href="/pages/lost-found.html">View Gallery</a>
+          </div>
+          <ul class="notice-list">
+            <!--CPP_RECENT_NOTICES-->
+          </ul>
+        </div>
+
+        <aside class="glass-panel">
+          <span class="section-kicker">Campus Reference</span>
+          <h2 class="section-title" style="font-size: 1.6rem;">NUTECH Quick Guide</h2>
+          <ul class="campus-info-list">
+            <li>
+              <strong>Campus Address</strong>
+              National University of Technology (NUTECH), Main IJP Road, Sector I-12, Islamabad, Pakistan.
+            </li>
+            <li>
+              <strong>Official University Portal</strong>
+              Confirm semester schedules, fee circulars, and official updates directly at
+              <a href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer" style="color: var(--cyan); font-weight: 600;">nutech.edu.pk</a>.
+            </li>
+            <li>
+              <strong>Student Affairs &amp; Financial Aid</strong>
+              Visit the Student Affairs Desk in the Main Academic Block for physical ID verification and semester
+              financial aid circulars.
+            </li>
+            <li>
+              <strong>Development Team</strong>
+              Built by 6 BS Data Science (1st Semester) students using pure HTML5, CSS3, and modular C++ file handling.
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">NUTECH Campus Companion</h3>
+          <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
+            Centralized student portal for National University of Technology (NUTECH), Islamabad &mdash;
+            built by BS Data Science (1st Semester) students.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">Portal Modules</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/lost-found.html">Lost &amp; Found Hub</a></li>
+            <li><a href="/pages/scholarships.html">Scholarship Directory</a></li>
+            <li><a href="/pages/societies.html">Student Societies</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Project &amp; University</h3>
+          <ul class="footer-links">
+            <li><a href="/pages/team.html">Our Team</a></li>
+            <li><a href="/pages/contact.html">Contact &amp; About</a></li>
+            <li><a href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Website</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
+        <span>Built strictly with HTML5, CSS3 &amp; C++</span>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

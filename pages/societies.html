@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Societies — NUTECH Campus Companion</title>
+  <meta name="description" content="Explore NUTECH student societies including IEEE Society, Sports Society, Media Society, and Literary Society, and register your interest.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="nav-bar">
+        <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </span>
+          <span class="brand-name">NUTECH Campus Companion</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </label>
+
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="/index.html">Home</a></li>
+          <li><a class="nav-link" href="/pages/lost-found.html">Lost &amp; Found</a></li>
+          <li><a class="nav-link" href="/pages/scholarships.html">Scholarships</a></li>
+          <li><a class="nav-link active" href="/pages/societies.html">Societies</a></li>
+          <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
+          <li><a class="nav-link" href="/pages/contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="btn btn-glow btn-sm" href="/pages/lost-found.html#report-forms">Report Item</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <span class="section-kicker">Campus Communities</span>
+          <h1>NUTECH Student Societies</h1>
+          <p>
+            Join technical labs, athletics, campus media production, and debate halls. Every registration
+            is recorded permanently inside <code>cpp/data/societies.txt</code>.
+          </p>
+        </div>
+        <a class="btn btn-teal btn-sm" href="#society-register">Join a Society</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!--CPP_SOCIETY_BANNER-->
+
+        <div class="societies-grid">
+          <article class="society-visual-card">
+            <div class="society-media">
+              <img src="/images/society-ieee.jpg" referrerpolicy="no-referrer" alt="University engineering and data science students collaborating in a modern robotics lab">
+              <div class="society-media-scrim">
+                <span class="society-media-label">Technical &amp; Computing</span>
+                <span class="society-media-count"><!--CPP_IEEE_COUNT--> registered</span>
+              </div>
+            </div>
+            <div class="society-body">
+              <h3>IEEE Society</h3>
+              <p class="record-desc">
+                Drives coding workshops, data science peer sessions, robotics hardware demos, and engineering competitions.
+              </p>
+              <ul class="society-list">
+                <li>Python, C++, and Data Science hands-on coding sessions</li>
+                <li>Robotics prototyping labs and inter-university hackathons</li>
+                <li>Technical speaker seminars and project showcases</li>
+              </ul>
+              <div class="society-benefit">
+                <strong>Student Benefit:</strong> Build real engineering teamwork, technical confidence, and peer mentorship.
+              </div>
+              <div class="card-footer">
+                <a class="btn btn-glow btn-sm" href="#society-register">Join Society &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="society-visual-card">
+            <div class="society-media">
+              <img src="/images/society-sports.jpg" referrerpolicy="no-referrer" alt="Illuminated university futsal and athletic sports complex at night">
+              <div class="society-media-scrim">
+                <span class="society-media-label">Athletics &amp; Fitness</span>
+                <span class="society-media-count"><!--CPP_SPORTS_COUNT--> registered</span>
+              </div>
+            </div>
+            <div class="society-body">
+              <h3>Sports Society</h3>
+              <p class="record-desc">
+                Organizes inter-departmental leagues, campus tournaments, fitness initiatives, and university sports galas.
+              </p>
+              <ul class="society-list">
+                <li>Cricket, futsal, badminton, table tennis, and volleyball</li>
+                <li>Annual NUTECH Sports Gala and inter-university friendlies</li>
+                <li>Structured team tryouts and athletic conditioning</li>
+              </ul>
+              <div class="society-benefit">
+                <strong>Student Benefit:</strong> Stay active, build sportsmanship, and represent your department across campus.
+              </div>
+              <div class="card-footer">
+                <a class="btn btn-glow btn-sm" href="#society-register">Join Society &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="society-visual-card">
+            <div class="society-media">
+              <img src="/images/society-media.jpg" referrerpolicy="no-referrer" alt="University students filming and color-grading video inside a modern media studio">
+              <div class="society-media-scrim">
+                <span class="society-media-label">Photography &amp; Film</span>
+                <span class="society-media-count"><!--CPP_MEDIA_COUNT--> registered</span>
+              </div>
+            </div>
+            <div class="society-body">
+              <h3>Media Society</h3>
+              <p class="record-desc">
+                Captures campus events, student documentaries, digital graphic campaigns, and official university coverage.
+              </p>
+              <ul class="society-list">
+                <li>Event photography, cinema videography, and post-production</li>
+                <li>Campus magazine visual direction and design sprints</li>
+                <li>Live event coverage across seminars and sports galas</li>
+              </ul>
+              <div class="society-benefit">
+                <strong>Student Benefit:</strong> Master camera storytelling, editing workflows, and digital visual design.
+              </div>
+              <div class="card-footer">
+                <a class="btn btn-glow btn-sm" href="#society-register">Join Society &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="society-visual-card">
+            <div class="society-media">
+              <img src="/images/society-literary.jpg" referrerpolicy="no-referrer" alt="Student speaker at an illuminated modern university debate auditorium podium">
+              <div class="society-media-scrim">
+                <span class="society-media-label">Debate &amp; Literature</span>
+                <span class="society-media-count"><!--CPP_LITERARY_COUNT--> registered</span>
+              </div>
+            </div>
+            <div class="society-body">
+              <h3>Literary Society</h3>
+              <p class="record-desc">
+                Cultivates bilingual public speaking, parliamentary debate, critical essays, and technical writing mastery.
+              </p>
+              <ul class="society-list">
+                <li>Parliamentary debates, declamation contests, and panels</li>
+                <li>Annual campus publication essays and poetry evenings</li>
+                <li>Presentation and communication skill workshops</li>
+              </ul>
+              <div class="society-benefit">
+                <strong>Student Benefit:</strong> Develop stage presence, persuasive speaking, and structured academic writing.
+              </div>
+              <div class="card-footer">
+                <a class="btn btn-glow btn-sm" href="#society-register">Join Society &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="contact-grid">
+          <article class="form-card" id="society-register">
+            <div class="form-card-head">
+              <h2>Society Interest Registration</h2>
+              <span class="status-tag status-info">C++ Saved</span>
+            </div>
+            <form action="/cgi-bin/societies" method="POST">
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label class="form-label" for="soc-name">Select Society *</label>
+                  <select class="form-control" id="soc-name" name="societyName" required>
+                    <option value="">Choose a society</option>
+                    <option value="IEEE Society">IEEE Society</option>
+                    <option value="Sports Society">Sports Society</option>
+                    <option value="Media Society">Media Society</option>
+                    <option value="Literary Society">Literary Society</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="soc-student">Student Name *</label>
+                  <input class="form-control" type="text" id="soc-student" name="studentName" required minlength="2" placeholder="Full name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="soc-roll">Roll Number / Reg ID *</label>
+                  <input class="form-control" type="text" id="soc-roll" name="rollNumber" required minlength="3" placeholder="e.g., NUTECH-24-DS-015">
+                </div>
+                <div class="form-group full">
+                  <label class="form-label" for="soc-email">University Email *</label>
+                  <input class="form-control" type="email" id="soc-email" name="email" required placeholder="name@student.nutech.edu.pk">
+                </div>
+                <div class="form-group full">
+                  <label class="form-label" for="soc-interest">Area of Interest / Activities *</label>
+                  <input class="form-control" type="text" id="soc-interest" name="interestArea" required minlength="3" placeholder="e.g., Data Science workshops, futsal, photography">
+                </div>
+                <div class="form-group full">
+                  <button class="btn btn-glow" type="submit">Submit Registration</button>
+                </div>
+              </div>
+            </form>
+          </article>
+
+          <div class="glass-panel">
+            <div class="section-header" style="margin-bottom: 1.15rem;">
+              <div>
+                <span class="section-kicker">Recent Activity</span>
+                <h2 class="section-title" style="font-size: 1.45rem;">Student Registrations</h2>
+              </div>
+            </div>
+            <!--CPP_SOCIETY_REGISTRATIONS-->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">NUTECH Campus Companion</h3>
+          <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
+            Centralized student portal for National University of Technology (NUTECH), Islamabad.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">Portal Modules</h3>
+          <ul class="footer-links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/lost-found.html">Lost &amp; Found Hub</a></li>
+            <li><a href="/pages/scholarships.html">Scholarship Directory</a></li>
+            <li><a href="/pages/societies.html">Student Societies</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Project &amp; University</h3>
+          <ul class="footer-links">
+            <li><a href="/pages/team.html">Our Team</a></li>
+            <li><a href="/pages/contact.html">Contact &amp; About</a></li>
+            <li><a href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Website</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
+        <span>Built strictly with HTML5, CSS3 &amp; C++</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
