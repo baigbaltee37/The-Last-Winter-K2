@@ -3,10 +3,14 @@
   "private": true,
   "version": "1.0.1",
   "scripts": {
-    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
-    "start": "./cpp/campus_companion",
-    "build": "rm -rf dist && mkdir -p dist/pages dist/images && cp index.html style.css dist/ && cp pages/*.html dist/pages/ && cp images/* dist/images/ && if command -v g++ >/dev/null 2>&1; then g++ -std=c++17 -Wall -Wextra cpp/main.cpp -o cpp/campus_companion; fi",
-    "clean": "rm -rf cpp/campus_companion dist",
-    "lint": "g++ -std=c++17 -Wall -Wextra -fsyntax-only cpp/main.cpp"
+    "dev": "vite --port 3000 --host 0.0.0.0",
+    "start": "vite preview --port 3000 --host 0.0.0.0",
+    "build": "vite build",
+    "clean": "rm -rf dist",
+    "lint": "node --check js/data.js && node --check js/scene3d.js && node --check js/app.js"
+  },
+  "dependencies": {
+    "three": "^0.187.0",
+    "vite": "^8.4.2"
   }
 }

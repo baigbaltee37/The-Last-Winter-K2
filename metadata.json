@@ -1,5 +1,5 @@
 {
   "name": "NUTECH Campus Companion",
-  "description": "Centralized student portal for National University of Technology (NUTECH), Islamabad built strictly with HTML5, CSS3, and Basic C++.",
+  "description": "Interactive 3D university student-support platform prototype for NUTECH Islamabad featuring a Three.js campus hero, student dashboard, Lost & Found, Scholarships, and Societies.",
   "requestFramePermissions": []
 }
