@@ -4,100 +4,144 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Scholarships — NUTECH Campus Companion</title>
-  <meta name="description" content="Scholarship information cards for NUTECH students covering Merit-Based, Need-Based, Government, and University financial aid.">
+  <meta name="description" content="Scholarship cards covering NUTECH financial aid, HEC, PEEF, and Government scholarships.">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <!-- NAVIGATION BAR -->
   <header class="site-header">
-    <div class="container nav-bar">
-      <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-            <path d="M2 17l10 5 10-5"></path>
-            <path d="M2 12l10 5 10-5"></path>
-          </svg>
-        </span>
-        <span class="brand-name">NUTECH Campus Companion</span>
+    <div class="container navbar">
+      <a class="logo" href="/index.html">
+        <span class="logo-box">NC</span>
+        <span class="logo-text">NUTECH Campus Companion</span>
       </a>
 
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
-      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </label>
-
-      <ul class="nav-menu">
-        <li><a class="nav-link" href="/index.html">Home</a></li>
-        <li><a class="nav-link" href="/pages/lost-found.html">Lost &amp; Found</a></li>
-        <li><a class="nav-link active" href="/pages/scholarships.html">Scholarships</a></li>
-        <li><a class="nav-link" href="/pages/societies.html">Student Societies</a></li>
-        <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
-        <li><a class="nav-link" href="/pages/contact.html">Contact Us</a></li>
+      <ul class="nav-links">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
+        <li><a class="active" href="/pages/scholarships.html">Scholarships</a></li>
+        <li><a href="/pages/societies.html">Societies</a></li>
+        <li><a href="/pages/team.html">Our Team</a></li>
+        <li><a href="/pages/contact.html">Contact Us</a></li>
       </ul>
 
-      <div class="nav-actions">
-        <a class="btn btn-orange btn-sm" href="/pages/lost-found.html#report-forms">Report Item</a>
-      </div>
+      <a class="btn btn-primary btn-sm" href="/pages/lost-found.html#report-section">Report Item</a>
     </div>
   </header>
 
   <main>
     <!-- PAGE BANNER -->
     <section class="page-banner">
-      <div class="container page-banner-inner">
-        <div>
-          <h1>Scholarships &amp; Financial Assistance</h1>
-          <p>
-            Explore Merit-Based, Need-Based, Government, and University financial support opportunities.
-            All scholarship cards load directly from <code>cpp/data/scholarships.txt</code>.
-          </p>
-        </div>
-        <a class="btn btn-orange btn-sm" href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Portal</a>
+      <div class="container">
+        <h1>Scholarships &amp; Financial Assistance</h1>
+        <p>
+          Discover Merit-Based, Need-Based, Government, and NUTECH Institutional scholarships along with
+          eligibility guidelines and required documents.
+        </p>
       </div>
     </section>
 
+    <!-- ADVISORY SPLIT CARD -->
     <section class="section">
       <div class="container">
-        <!-- FEATURE BANNER WITH CAMPUS LIBRARY PHOTO -->
-        <div class="feature-split" style="margin-bottom: 2.25rem;">
-          <div class="feature-split-img">
-            <img src="/images/campus-library.jpg" referrerpolicy="no-referrer" alt="Students studying inside the university library">
-          </div>
-          <div class="feature-split-body">
-            <span class="section-tag">Important Advisory</span>
-            <h2 class="section-title" style="font-size: 1.55rem;">Check Official University Circulars</h2>
-            <p style="color: var(--text-muted); margin: 0;">
-              Scholarship deadlines, tuition fee policies, and selection rules change each academic cycle.
-              Always confirm active dates directly with the NUTECH Student Financial Aid Office or through
-              the verified official portal links listed on each card below.
+        <div class="split-card" style="margin-bottom: 36px;">
+          <img src="/images/campus-library.jpg" referrerpolicy="no-referrer" alt="University students studying together inside library">
+          <div class="split-body">
+            <span class="section-label">Student Financial Aid Advisory</span>
+            <h2>Verify Active Semester Deadlines</h2>
+            <p>
+              Scholarship dates and criteria update each semester. Always confirm official announcements
+              with the NUTECH Student Financial Aid Office or through the official links below.
             </p>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Visit Official NUTECH Website</a>
+            </div>
           </div>
         </div>
 
-        <!-- SCHOLARSHIP SEARCH & CATEGORY FILTER -->
-        <form class="filter-bar" action="/pages/scholarships.html" method="GET" style="grid-template-columns: 1.5fr 1fr auto auto;">
-          <div class="form-group">
-            <label class="form-label" for="schol-search">Search Scholarships</label>
-            <input class="form-control" type="search" id="schol-search" name="search" value="<!--CPP_SCHOLARSHIP_SEARCH-->" placeholder="Search by name, provider, or keyword...">
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="schol-type">Category</label>
-            <select class="form-control" id="schol-type" name="type">
-              <!--CPP_SCHOLARSHIP_OPTIONS-->
-            </select>
-          </div>
-          <button class="btn btn-royal" type="submit">Filter</button>
-          <a class="btn btn-secondary" href="/pages/scholarships.html">Reset</a>
-        </form>
+        <!-- SCHOLARSHIP CARDS -->
+        <div class="section-heading">
+          <span class="section-label">Available Opportunities</span>
+          <h2>Scholarship Directory Cards</h2>
+          <p>Four major financial aid programs relevant to undergraduate students at NUTECH Islamabad.</p>
+        </div>
 
-        <!-- C++ injects scholarship information cards here -->
-        <div class="records-grid">
-          <!--CPP_SCHOLARSHIP_LIST-->
+        <div class="card-grid-2">
+          <article class="card card-top-navy">
+            <div class="card-meta">University Assistance &middot; NUTECH</div>
+            <h3>NUTECH Merit &amp; Need-Based Financial Assistance</h3>
+            <p>
+              Institutional merit scholarships and need-based tuition fee assistance managed through
+              NUTECH Student Financial Aid.
+            </p>
+            <div class="highlight-box">
+              <strong>Eligibility:</strong> Undergraduate students enrolled at NUTECH meeting official academic standing or financial need criteria announced per semester.
+            </div>
+            <div class="card-details">
+              <p><strong>Required Documents:</strong> University enrollment record, latest transcript, guardian income proof, and Financial Aid form.</p>
+              <p><strong>How to Apply:</strong> Submit documents to the NUTECH Student Affairs &amp; Financial Aid Office.</p>
+            </div>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official Portal</a>
+            </div>
+          </article>
+
+          <article class="card card-top-navy">
+            <div class="card-meta">Need-Based &middot; HEC Pakistan</div>
+            <h3>HEC Need-Based Scholarship Program</h3>
+            <p>
+              Federal financial support assisting talented undergraduate students from low-income backgrounds
+              with tuition and stipend support.
+            </p>
+            <div class="highlight-box">
+              <strong>Eligibility:</strong> Pakistani nationals enrolled in eligible HEC-recognized degree programs demonstrating verified financial need.
+            </div>
+            <div class="card-details">
+              <p><strong>Required Documents:</strong> CNIC/B-Form, guardian income certificate, utility bills, fee challan, and HEC form.</p>
+              <p><strong>How to Apply:</strong> Apply through the university Financial Aid focal person when HEC announces allocations.</p>
+            </div>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.hec.gov.pk" target="_blank" rel="noopener noreferrer">Visit HEC Website</a>
+            </div>
+          </article>
+
+          <article class="card card-top-navy">
+            <div class="card-meta">Merit-Based &middot; PEEF</div>
+            <h3>PEEF Undergraduate Merit &amp; Need Scholarship</h3>
+            <p>
+              Merit-cum-need scholarship supporting high-achieving students domiciled in Punjab across accredited
+              engineering and technology universities.
+            </p>
+            <div class="highlight-box">
+              <strong>Eligibility:</strong> Punjab domicile, verified HSSC/intermediate merit standing, and household income threshold defined by PEEF.
+            </div>
+            <div class="card-details">
+              <p><strong>Required Documents:</strong> Punjab domicile, Matric &amp; Inter mark sheets, family income affidavit, university verification.</p>
+              <p><strong>How to Apply:</strong> Submit verification documents via the PEEF portal or university focal office.</p>
+            </div>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.peef.org.pk" target="_blank" rel="noopener noreferrer">Visit PEEF Portal</a>
+            </div>
+          </article>
+
+          <article class="card card-top-navy">
+            <div class="card-meta">Government &middot; Federal &amp; Provincial</div>
+            <h3>Honhaar &amp; Government Undergraduate Scholarships</h3>
+            <p>
+              Public-sector merit and talent scholarships aimed at supporting undergraduate students pursuing
+              computing, data science, and engineering degrees.
+            </p>
+            <div class="highlight-box">
+              <strong>Eligibility:</strong> Based on official government intake (domicile, recent board/university GPA, and enrollment verification).
+            </div>
+            <div class="card-details">
+              <p><strong>Required Documents:</strong> CNIC, academic transcripts, bonafide enrollment certificate, and guardian income proof.</p>
+              <p><strong>How to Apply:</strong> Check official government and HEC/university portals during active intake windows.</p>
+            </div>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.hec.gov.pk" target="_blank" rel="noopener noreferrer">Check Official Intake</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -108,22 +152,23 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 class="footer-title">NUTECH Campus Companion</h3>
-          <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
-            A first-semester university portal project created for NUTECH Islamabad students using HTML5, CSS3, and C++.
+          <h3>NUTECH Campus Companion</h3>
+          <p>
+            A first-semester Programming Fundamentals project built for NUTECH Islamabad students using
+            HTML5, CSS3, and Basic C++.
           </p>
         </div>
         <div>
-          <h3 class="footer-title">Portal Pages</h3>
+          <h3>Main Pages</h3>
           <ul class="footer-links">
             <li><a href="/index.html">Home</a></li>
             <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
             <li><a href="/pages/scholarships.html">Scholarships</a></li>
-            <li><a href="/pages/societies.html">Student Societies</a></li>
+            <li><a href="/pages/societies.html">Societies</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Project &amp; Campus</h3>
+          <h3>Team &amp; Support</h3>
           <ul class="footer-links">
             <li><a href="/pages/team.html">Our Team</a></li>
             <li><a href="/pages/contact.html">Contact Us</a></li>
@@ -133,7 +178,7 @@
       </div>
       <div class="footer-bottom">
         <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
-        <span>HTML5 + CSS3 + C++ (&lt;fstream&gt;)</span>
+        <span>HTML5 + CSS3 + Basic C++</span>
       </div>
     </div>
   </footer>

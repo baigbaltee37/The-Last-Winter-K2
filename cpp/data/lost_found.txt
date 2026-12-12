@@ -1,6 +1,0 @@
-1|Lost|Hamza Tariq|Casio fx-991EX Scientific Calculator|Electronics|Black Casio ClassWiz calculator inside a grey zip pouch with a blue NUTECH sticker on the lid.|2026-12-08|Academic Block A - Room 204|hamza.tariq@student.nutech.edu.pk
-2|Found|Ayesha Siddiqui|NUTECH Student ID Card|ID Cards|Found an undergraduate BSCS student ID card near the Central Library main staircase.|2026-12-09|Central Library Entrance|Submit to Student Affairs Desk / +92-300-5550142
-3|Lost|Usman Farooq|HP 65W USB-C Laptop Charger|Electronics|Black laptop power adapter with two-pin extension cord left plugged under the third row desk.|2026-12-10|Computer Lab 2 - Block B|usman.farooq@student.nutech.edu.pk
-4|Found|Zainab Noor|Blue Spiral Calculus Notebook|Books|Handwritten Linear Algebra and Calculus notes with graph sheets tucked inside the front cover.|2026-12-10|Main Cafeteria - Counter Table 4|zainab.noor@student.nutech.edu.pk
-5|Lost|Salman Khalid|Stainless Steel Thermal Flask|Accessories|Matte navy 500ml insulated water bottle left after morning workshop session.|2026-12-11|Engineering Workshop - Gate 2|salman.khalid@student.nutech.edu.pk
-6|Found|Bilal Ahmed|Black Wireless Mouse (Logitech M185)|Electronics|Found near the front projector podium after the 11:00 AM Programming Fundamentals lab.|2026-12-11|Academic Block B - Lab 1|bilal.ahmed@student.nutech.edu.pk

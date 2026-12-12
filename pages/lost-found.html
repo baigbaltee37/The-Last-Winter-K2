@@ -4,222 +4,229 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lost &amp; Found — NUTECH Campus Companion</title>
-  <meta name="description" content="Report lost belongings or found items and search records stored by C++ at NUTECH Islamabad.">
+  <meta name="description" content="Report lost belongings or view found items across NUTECH Islamabad campus.">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <!-- NAVIGATION BAR -->
   <header class="site-header">
-    <div class="container nav-bar">
-      <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-            <path d="M2 17l10 5 10-5"></path>
-            <path d="M2 12l10 5 10-5"></path>
-          </svg>
-        </span>
-        <span class="brand-name">NUTECH Campus Companion</span>
+    <div class="container navbar">
+      <a class="logo" href="/index.html">
+        <span class="logo-box">NC</span>
+        <span class="logo-text">NUTECH Campus Companion</span>
       </a>
 
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
-      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </label>
-
-      <ul class="nav-menu">
-        <li><a class="nav-link" href="/index.html">Home</a></li>
-        <li><a class="nav-link active" href="/pages/lost-found.html">Lost &amp; Found</a></li>
-        <li><a class="nav-link" href="/pages/scholarships.html">Scholarships</a></li>
-        <li><a class="nav-link" href="/pages/societies.html">Student Societies</a></li>
-        <li><a class="nav-link" href="/pages/team.html">Our Team</a></li>
-        <li><a class="nav-link" href="/pages/contact.html">Contact Us</a></li>
+      <ul class="nav-links">
+        <li><a href="/index.html">Home</a></li>
+        <li><a class="active" href="/pages/lost-found.html">Lost &amp; Found</a></li>
+        <li><a href="/pages/scholarships.html">Scholarships</a></li>
+        <li><a href="/pages/societies.html">Societies</a></li>
+        <li><a href="/pages/team.html">Our Team</a></li>
+        <li><a href="/pages/contact.html">Contact Us</a></li>
       </ul>
 
-      <div class="nav-actions">
-        <a class="btn btn-orange btn-sm" href="#report-forms">Report Item</a>
-      </div>
+      <a class="btn btn-primary btn-sm" href="#report-section">Report Item</a>
     </div>
   </header>
 
   <main>
     <!-- PAGE BANNER -->
     <section class="page-banner">
-      <div class="container page-banner-inner">
-        <div>
-          <h1>Campus Lost &amp; Found</h1>
-          <p>
-            Submit lost belongings or log found items across NUTECH classrooms, labs, and library.
-            Every report is saved permanently inside <code>cpp/data/lost_found.txt</code> using C++.
-          </p>
-        </div>
-        <a class="btn btn-orange btn-sm" href="#records-list">Browse Submitted Items</a>
+      <div class="container">
+        <h1>Campus Lost &amp; Found</h1>
+        <p>
+          Submit lost or found item details using our simple HTML5 forms below, or browse active campus
+          notices from NUTECH academic blocks, labs, and library.
+        </p>
       </div>
     </section>
 
-    <section class="section" id="report-forms">
+    <!-- REPORT LOST OR FOUND ITEM FORMS -->
+    <section class="section" id="report-section">
       <div class="container">
-        <!-- C++ displays success or error messages here after form submission -->
-        <!--CPP_FEEDBACK_BANNER-->
-
-        <div class="section-header">
-          <div>
-            <span class="section-tag">Step 1 &middot; Submit a Report</span>
-            <h2 class="section-title">Report Lost or Found Items</h2>
-            <p class="section-subtitle">
-              Fill out the matching form below. Required fields help students identify and return items quickly.
-            </p>
-          </div>
+        <div class="section-heading">
+          <span class="section-label">Report an Item</span>
+          <h2>Lost &amp; Found Submission Forms</h2>
+          <p>Fill out the form below. Required HTML5 fields ensure clear item descriptions and contact details.</p>
         </div>
 
-        <!-- TWO SIDE-BY-SIDE FORMS: LOST ITEM & FOUND ITEM -->
-        <div class="two-col-forms">
-          <!-- Lost Item Form (POSTs to C++ handler /cgi-bin/lost_found) -->
-          <article class="form-card">
-            <div class="form-card-head">
-              <h2>Report Lost Item</h2>
-              <span class="status-tag status-lost">Lost</span>
-            </div>
-            <form action="/cgi-bin/lost_found" method="POST">
-              <input type="hidden" name="reportType" value="Lost">
-              <div class="form-grid">
-                <div class="form-group">
-                  <label class="form-label" for="lost-studentName">Student Name *</label>
-                  <input class="form-control" type="text" id="lost-studentName" name="studentName" required minlength="2" placeholder="e.g., Hamza Tariq">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lost-itemName">Item Name *</label>
-                  <input class="form-control" type="text" id="lost-itemName" name="itemName" required minlength="2" placeholder="e.g., Scientific Calculator">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lost-category">Category *</label>
-                  <select class="form-control" id="lost-category" name="category" required>
-                    <option value="">Select category</option>
-                    <option value="Electronics">Electronics</option>
-                    <option value="ID Cards">ID Cards</option>
-                    <option value="Books">Books</option>
-                    <option value="Accessories">Accessories</option>
-                    <option value="Clothing">Clothing</option>
-                    <option value="Other">Other</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lost-date">Date Lost *</label>
-                  <input class="form-control" type="date" id="lost-date" name="date" required>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lost-location">Last Seen Location *</label>
-                  <input class="form-control" type="text" id="lost-location" name="location" required minlength="2" placeholder="e.g., Block A - Room 204">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lost-contactInfo">Contact Information *</label>
-                  <input class="form-control" type="text" id="lost-contactInfo" name="contactInfo" required minlength="3" placeholder="University email or phone">
-                </div>
-                <div class="form-group full">
-                  <label class="form-label" for="lost-description">Description *</label>
-                  <textarea class="form-control" id="lost-description" name="description" required minlength="8" placeholder="Color, brand, stickers, or identifying features..."></textarea>
-                </div>
-                <div class="form-group full">
-                  <button class="btn btn-orange" type="submit">Submit Lost Item</button>
-                </div>
+        <div class="card-grid-2">
+          <!-- Lost Item Form -->
+          <div class="form-box">
+            <h3>Report a Lost Item</h3>
+            <form action="/pages/lost-found.html" method="GET">
+              <div class="form-group">
+                <label for="lost-student">Student Name *</label>
+                <input class="input-box" type="text" id="lost-student" name="studentName" required placeholder="e.g., Hamza Tariq">
               </div>
+              <div class="form-group">
+                <label for="lost-item">Item Name *</label>
+                <input class="input-box" type="text" id="lost-item" name="itemName" required placeholder="e.g., Scientific Calculator">
+              </div>
+              <div class="form-group">
+                <label for="lost-category">Category *</label>
+                <select class="input-box" id="lost-category" name="category" required>
+                  <option value="">Select category</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="ID Cards">ID Cards</option>
+                  <option value="Books">Books</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="lost-location">Last Seen Location *</label>
+                <input class="input-box" type="text" id="lost-location" name="location" required placeholder="e.g., Block A - Room 204">
+              </div>
+              <div class="form-group">
+                <label for="lost-date">Date Lost *</label>
+                <input class="input-box" type="date" id="lost-date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="lost-contact">Contact Email or Phone *</label>
+                <input class="input-box" type="text" id="lost-contact" name="contact" required placeholder="name@student.nutech.edu.pk">
+              </div>
+              <div class="form-group">
+                <label for="lost-desc">Description *</label>
+                <textarea class="input-box" id="lost-desc" name="description" required placeholder="Color, brand, stickers, or identifying marks..."></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Submit Lost Report</button>
             </form>
-          </article>
+          </div>
 
-          <!-- Found Item Form (POSTs to C++ handler /cgi-bin/lost_found) -->
-          <article class="form-card">
-            <div class="form-card-head">
-              <h2>Report Found Item</h2>
-              <span class="status-tag status-found">Found</span>
-            </div>
-            <form action="/cgi-bin/lost_found" method="POST">
-              <input type="hidden" name="reportType" value="Found">
-              <div class="form-grid">
-                <div class="form-group">
-                  <label class="form-label" for="found-studentName">Your Name *</label>
-                  <input class="form-control" type="text" id="found-studentName" name="studentName" required minlength="2" placeholder="e.g., Ayesha Siddiqui">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="found-itemName">Item Name *</label>
-                  <input class="form-control" type="text" id="found-itemName" name="itemName" required minlength="2" placeholder="e.g., NUTECH Student ID Card">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="found-category">Category *</label>
-                  <select class="form-control" id="found-category" name="category" required>
-                    <option value="">Select category</option>
-                    <option value="Electronics">Electronics</option>
-                    <option value="ID Cards">ID Cards</option>
-                    <option value="Books">Books</option>
-                    <option value="Accessories">Accessories</option>
-                    <option value="Clothing">Clothing</option>
-                    <option value="Other">Other</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="found-date">Date Found *</label>
-                  <input class="form-control" type="date" id="found-date" name="date" required>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="found-location">Location Found *</label>
-                  <input class="form-control" type="text" id="found-location" name="location" required minlength="2" placeholder="e.g., Central Library Entrance">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="found-contactInfo">Contact / Pickup Desk *</label>
-                  <input class="form-control" type="text" id="found-contactInfo" name="contactInfo" required minlength="3" placeholder="Email, phone, or Student Affairs Desk">
-                </div>
-                <div class="form-group full">
-                  <label class="form-label" for="found-description">Description *</label>
-                  <textarea class="form-control" id="found-description" name="description" required minlength="8" placeholder="Describe visible features without sharing private ID numbers..."></textarea>
-                </div>
-                <div class="form-group full">
-                  <button class="btn btn-cyan" type="submit">Submit Found Item</button>
-                </div>
+          <!-- Found Item Form -->
+          <div class="form-box">
+            <h3>Report a Found Item</h3>
+            <form action="/pages/lost-found.html" method="GET">
+              <div class="form-group">
+                <label for="found-student">Your Name *</label>
+                <input class="input-box" type="text" id="found-student" name="studentName" required placeholder="e.g., Ayesha Siddiqui">
               </div>
+              <div class="form-group">
+                <label for="found-item">Item Name *</label>
+                <input class="input-box" type="text" id="found-item" name="itemName" required placeholder="e.g., NUTECH Student ID Card">
+              </div>
+              <div class="form-group">
+                <label for="found-category">Category *</label>
+                <select class="input-box" id="found-category" name="category" required>
+                  <option value="">Select category</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="ID Cards">ID Cards</option>
+                  <option value="Books">Books</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="found-location">Location Found *</label>
+                <input class="input-box" type="text" id="found-location" name="location" required placeholder="e.g., Central Library Entrance">
+              </div>
+              <div class="form-group">
+                <label for="found-date">Date Found *</label>
+                <input class="input-box" type="date" id="found-date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="found-contact">Contact or Pickup Desk *</label>
+                <input class="input-box" type="text" id="found-contact" name="contact" required placeholder="Email, phone, or Student Affairs Desk">
+              </div>
+              <div class="form-group">
+                <label for="found-desc">Description *</label>
+                <textarea class="input-box" id="found-desc" name="description" required placeholder="Mention general color or features of the found item..."></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Submit Found Report</button>
             </form>
-          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECENT CAMPUS LOST & FOUND RECORDS -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">Campus Notice Board</span>
+          <h2>Recent Lost &amp; Found Items</h2>
+          <p>These sample campus entries match the 1D array records in our C++ console program (<code>cpp/main.cpp</code>).</p>
         </div>
 
-        <!-- SEARCH & FILTER DIRECTORY -->
-        <div id="records-list">
-          <div class="section-header">
-            <div>
-              <span class="section-tag">Step 2 &middot; Search Records</span>
-              <h2 class="section-title">Submitted Lost &amp; Found Items</h2>
-              <p class="section-subtitle">
-                Filter items by keyword, category, or report type using standard HTML GET parameters handled by C++.
-              </p>
+        <div class="card-grid-2">
+          <article class="card card-top-navy">
+            <div class="card-meta">
+              <span class="status-lost">Lost Item</span> &middot; Electronics &middot; 2026-12-08
             </div>
-          </div>
+            <h3>Casio fx-991EX Scientific Calculator</h3>
+            <p>Black Casio ClassWiz calculator inside a grey zip pouch with a blue NUTECH sticker on the lid.</p>
+            <div class="card-details">
+              <p><strong>Location:</strong> Academic Block A - Room 204</p>
+              <p><strong>Reported by:</strong> Hamza Tariq</p>
+              <p><strong>Contact:</strong> hamza.tariq@student.nutech.edu.pk</p>
+            </div>
+          </article>
 
-          <form class="filter-bar" action="/pages/lost-found.html#records-list" method="GET">
-            <div class="form-group">
-              <label class="form-label" for="filter-search">Search Keyword</label>
-              <input class="form-control" type="search" id="filter-search" name="search" value="<!--CPP_SEARCH_VALUE-->" placeholder="Search item name, location, description...">
+          <article class="card card-top-navy">
+            <div class="card-meta">
+              <span class="status-found">Found Item</span> &middot; ID Cards &middot; 2026-12-09
             </div>
-            <div class="form-group">
-              <label class="form-label" for="filter-category">Category</label>
-              <select class="form-control" id="filter-category" name="category">
-                <!--CPP_CATEGORY_OPTIONS-->
-              </select>
+            <h3>NUTECH Student ID Card</h3>
+            <p>Found an undergraduate BSCS student ID card near the Central Library main staircase.</p>
+            <div class="card-details">
+              <p><strong>Location:</strong> Central Library Entrance</p>
+              <p><strong>Reported by:</strong> Ayesha Siddiqui</p>
+              <p><strong>Contact:</strong> Student Affairs Desk / +92-300-5550142</p>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="filter-type">Report Type</label>
-              <select class="form-control" id="filter-type" name="type">
-                <!--CPP_TYPE_OPTIONS-->
-              </select>
-            </div>
-            <button class="btn btn-royal" type="submit">Search</button>
-            <a class="btn btn-secondary" href="/pages/lost-found.html#records-list">Clear</a>
-          </form>
+          </article>
 
-          <!-- C++ injects all matching Lost & Found item cards here -->
-          <div class="records-grid">
-            <!--CPP_LOST_FOUND_LIST-->
-          </div>
+          <article class="card card-top-navy">
+            <div class="card-meta">
+              <span class="status-lost">Lost Item</span> &middot; Electronics &middot; 2026-12-10
+            </div>
+            <h3>HP 65W USB-C Laptop Charger</h3>
+            <p>Black laptop power adapter with two-pin extension cord left plugged under the third row desk.</p>
+            <div class="card-details">
+              <p><strong>Location:</strong> Computer Lab 2 - Block B</p>
+              <p><strong>Reported by:</strong> Usman Farooq</p>
+              <p><strong>Contact:</strong> usman.farooq@student.nutech.edu.pk</p>
+            </div>
+          </article>
+
+          <article class="card card-top-navy">
+            <div class="card-meta">
+              <span class="status-found">Found Item</span> &middot; Books &middot; 2026-12-10
+            </div>
+            <h3>Blue Spiral Calculus Notebook</h3>
+            <p>Handwritten Linear Algebra and Calculus notes with graph sheets tucked inside the front cover.</p>
+            <div class="card-details">
+              <p><strong>Location:</strong> Main Cafeteria - Counter Table 4</p>
+              <p><strong>Reported by:</strong> Zainab Noor</p>
+              <p><strong>Contact:</strong> zainab.noor@student.nutech.edu.pk</p>
+            </div>
+          </article>
+
+          <article class="card card-top-navy">
+            <div class="card-meta">
+              <span class="status-lost">Lost Item</span> &middot; Accessories &middot; 2026-12-11
+            </div>
+            <h3>Stainless Steel Thermal Flask</h3>
+            <p>Matte navy 500ml insulated water bottle left after morning workshop session.</p>
+            <div class="card-details">
+              <p><strong>Location:</strong> Engineering Workshop - Gate 2</p>
+              <p><strong>Reported by:</strong> Salman Khalid</p>
+              <p><strong>Contact:</strong> salman.khalid@student.nutech.edu.pk</p>
+            </div>
+          </article>
+
+          <article class="card card-top-navy">
+            <div class="card-meta">
+              <span class="status-found">Found Item</span> &middot; Electronics &middot; 2026-12-11
+            </div>
+            <h3>Black Wireless Mouse (Logitech M185)</h3>
+            <p>Found near the front projector podium after the 11:00 AM Programming Fundamentals lab.</p>
+            <div class="card-details">
+              <p><strong>Location:</strong> Academic Block B - Lab 1</p>
+              <p><strong>Reported by:</strong> Bilal Ahmed</p>
+              <p><strong>Contact:</strong> bilal.ahmed@student.nutech.edu.pk</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -230,22 +237,23 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 class="footer-title">NUTECH Campus Companion</h3>
-          <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
-            A first-semester university portal project created for NUTECH Islamabad students using HTML5, CSS3, and C++.
+          <h3>NUTECH Campus Companion</h3>
+          <p>
+            A first-semester Programming Fundamentals project built for NUTECH Islamabad students using
+            HTML5, CSS3, and Basic C++.
           </p>
         </div>
         <div>
-          <h3 class="footer-title">Portal Pages</h3>
+          <h3>Main Pages</h3>
           <ul class="footer-links">
             <li><a href="/index.html">Home</a></li>
             <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
             <li><a href="/pages/scholarships.html">Scholarships</a></li>
-            <li><a href="/pages/societies.html">Student Societies</a></li>
+            <li><a href="/pages/societies.html">Societies</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Project &amp; Campus</h3>
+          <h3>Team &amp; Support</h3>
           <ul class="footer-links">
             <li><a href="/pages/team.html">Our Team</a></li>
             <li><a href="/pages/contact.html">Contact Us</a></li>
@@ -255,7 +263,7 @@
       </div>
       <div class="footer-bottom">
         <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
-        <span>HTML5 + CSS3 + C++ (&lt;fstream&gt;)</span>
+        <span>HTML5 + CSS3 + Basic C++</span>
       </div>
     </div>
   </footer>

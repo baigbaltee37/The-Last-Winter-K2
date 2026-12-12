@@ -3,150 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Team — NUTECH Campus Companion</title>
-  <meta name="description" content="Meet the six BS Data Science (1st Semester) students at NUTECH Islamabad who built NUTECH Campus Companion.">
+  <title>About Our Team — NUTECH Campus Companion</title>
+  <meta name="description" content="Meet the six BS Data Science (1st Semester) students at NUTECH Islamabad who created NUTECH Campus Companion.">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <!-- NAVIGATION BAR -->
   <header class="site-header">
-    <div class="container nav-bar">
-      <a class="brand-link" href="/index.html" aria-label="NUTECH Campus Companion Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-            <path d="M2 17l10 5 10-5"></path>
-            <path d="M2 12l10 5 10-5"></path>
-          </svg>
-        </span>
-        <span class="brand-name">NUTECH Campus Companion</span>
+    <div class="container navbar">
+      <a class="logo" href="/index.html">
+        <span class="logo-box">NC</span>
+        <span class="logo-text">NUTECH Campus Companion</span>
       </a>
 
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
-      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </label>
-
-      <ul class="nav-menu">
-        <li><a class="nav-link" href="/index.html">Home</a></li>
-        <li><a class="nav-link" href="/pages/lost-found.html">Lost &amp; Found</a></li>
-        <li><a class="nav-link" href="/pages/scholarships.html">Scholarships</a></li>
-        <li><a class="nav-link" href="/pages/societies.html">Student Societies</a></li>
-        <li><a class="nav-link active" href="/pages/team.html">Our Team</a></li>
-        <li><a class="nav-link" href="/pages/contact.html">Contact Us</a></li>
+      <ul class="nav-links">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
+        <li><a href="/pages/scholarships.html">Scholarships</a></li>
+        <li><a href="/pages/societies.html">Societies</a></li>
+        <li><a class="active" href="/pages/team.html">Our Team</a></li>
+        <li><a href="/pages/contact.html">Contact Us</a></li>
       </ul>
 
-      <div class="nav-actions">
-        <a class="btn btn-orange btn-sm" href="/pages/lost-found.html#report-forms">Report Item</a>
-      </div>
+      <a class="btn btn-primary btn-sm" href="/pages/contact.html">Contact Team</a>
     </div>
   </header>
 
   <main>
     <!-- PAGE BANNER -->
     <section class="page-banner">
-      <div class="container page-banner-inner">
-        <div>
-          <h1>Our Project Team</h1>
-          <p>
-            NUTECH Campus Companion was built by six BS Data Science (1st Semester) students at the
-            National University of Technology (NUTECH), Islamabad.
-          </p>
-        </div>
-        <a class="btn btn-orange btn-sm" href="/pages/contact.html">Contact Team</a>
+      <div class="container">
+        <h1>About Our Team</h1>
+        <p>
+          Meet the six BS Data Science (1st Semester) students at the National University of Technology
+          (NUTECH), Islamabad who designed and built this Programming Fundamentals project.
+        </p>
       </div>
     </section>
 
+    <!-- TEAM MEMBERS GRID -->
     <section class="section">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-tag">Project Members</span>
-            <h2 class="section-title">BS Data Science &mdash; 1st Semester</h2>
-            <p class="section-subtitle">
-              To add team member photos later, place an image in <code>images/</code> and replace the initials inside
-              <code>team-avatar-inner</code> with an <code>&lt;img&gt;</code> tag.
-            </p>
-          </div>
+        <div class="section-heading">
+          <span class="section-label">BS Data Science &middot; 1st Semester</span>
+          <h2>Project Group Members</h2>
+          <p>Each member contributed to HTML5 structure, CSS3 styling, campus data, and beginner C++ logic.</p>
         </div>
 
-        <!-- SIX TEAM MEMBER PROFILE CARDS -->
-        <div class="team-grid">
+        <div class="card-grid-3">
           <article class="team-card">
-            <div class="team-avatar-ring" aria-label="Portrait placeholder for Muhammad Hanzala">
-              <div class="team-avatar-inner">
-                <span class="team-photo-initials">MH</span>
-                <span class="team-photo-note">Photo Slot</span>
-              </div>
-            </div>
-            <h3 class="team-name">Muhammad Hanzala</h3>
-            <p class="team-program">BS Data Science &middot; 1st Semester</p>
-            <p class="team-inst">National University of Technology (NUTECH), Islamabad</p>
+            <div class="avatar-circle">MH</div>
+            <h3>Muhammad Hanzala</h3>
+            <p class="team-role">BS Data Science &middot; 1st Semester</p>
+            <p class="team-uni">National University of Technology (NUTECH), Islamabad</p>
           </article>
 
           <article class="team-card">
-            <div class="team-avatar-ring" aria-label="Portrait placeholder for Maisam Abbas Baig">
-              <div class="team-avatar-inner">
-                <span class="team-photo-initials">MB</span>
-                <span class="team-photo-note">Photo Slot</span>
-              </div>
-            </div>
-            <h3 class="team-name">Maisam Abbas Baig</h3>
-            <p class="team-program">BS Data Science &middot; 1st Semester</p>
-            <p class="team-inst">National University of Technology (NUTECH), Islamabad</p>
+            <div class="avatar-circle">MB</div>
+            <h3>Maisam Abbas Baig</h3>
+            <p class="team-role">BS Data Science &middot; 1st Semester</p>
+            <p class="team-uni">National University of Technology (NUTECH), Islamabad</p>
           </article>
 
           <article class="team-card">
-            <div class="team-avatar-ring" aria-label="Portrait placeholder for Hassan Rehman">
-              <div class="team-avatar-inner">
-                <span class="team-photo-initials">HR</span>
-                <span class="team-photo-note">Photo Slot</span>
-              </div>
-            </div>
-            <h3 class="team-name">Hassan Rehman</h3>
-            <p class="team-program">BS Data Science &middot; 1st Semester</p>
-            <p class="team-inst">National University of Technology (NUTECH), Islamabad</p>
+            <div class="avatar-circle">HR</div>
+            <h3>Hassan Rehman</h3>
+            <p class="team-role">BS Data Science &middot; 1st Semester</p>
+            <p class="team-uni">National University of Technology (NUTECH), Islamabad</p>
           </article>
 
           <article class="team-card">
-            <div class="team-avatar-ring" aria-label="Portrait placeholder for Ahmed Raza">
-              <div class="team-avatar-inner">
-                <span class="team-photo-initials">AR</span>
-                <span class="team-photo-note">Photo Slot</span>
-              </div>
-            </div>
-            <h3 class="team-name">Ahmed Raza</h3>
-            <p class="team-program">BS Data Science &middot; 1st Semester</p>
-            <p class="team-inst">National University of Technology (NUTECH), Islamabad</p>
+            <div class="avatar-circle">AR</div>
+            <h3>Ahmed Raza</h3>
+            <p class="team-role">BS Data Science &middot; 1st Semester</p>
+            <p class="team-uni">National University of Technology (NUTECH), Islamabad</p>
           </article>
 
           <article class="team-card">
-            <div class="team-avatar-ring" aria-label="Portrait placeholder for Abdur Rehman">
-              <div class="team-avatar-inner">
-                <span class="team-photo-initials">AR</span>
-                <span class="team-photo-note">Photo Slot</span>
-              </div>
-            </div>
-            <h3 class="team-name">Abdur Rehman</h3>
-            <p class="team-program">BS Data Science &middot; 1st Semester</p>
-            <p class="team-inst">National University of Technology (NUTECH), Islamabad</p>
+            <div class="avatar-circle">AR</div>
+            <h3>Abdur Rehman</h3>
+            <p class="team-role">BS Data Science &middot; 1st Semester</p>
+            <p class="team-uni">National University of Technology (NUTECH), Islamabad</p>
           </article>
 
           <article class="team-card">
-            <div class="team-avatar-ring" aria-label="Portrait placeholder for Muhammad Taha Mirza">
-              <div class="team-avatar-inner">
-                <span class="team-photo-initials">MT</span>
-                <span class="team-photo-note">Photo Slot</span>
-              </div>
-            </div>
-            <h3 class="team-name">Muhammad Taha Mirza</h3>
-            <p class="team-program">BS Data Science &middot; 1st Semester</p>
-            <p class="team-inst">National University of Technology (NUTECH), Islamabad</p>
+            <div class="avatar-circle">MT</div>
+            <h3>Muhammad Taha Mirza</h3>
+            <p class="team-role">BS Data Science &middot; 1st Semester</p>
+            <p class="team-uni">National University of Technology (NUTECH), Islamabad</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT COLLABORATION NOTE -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="split-card">
+          <img src="/images/campus-ieee.jpg" referrerpolicy="no-referrer" alt="Students collaborating on computing coursework at NUTECH">
+          <div class="split-body">
+            <span class="section-label">Programming Fundamentals Project</span>
+            <h2>Simple Code, Real Campus Usefulness</h2>
+            <p>
+              Our goal was to apply core 1st-semester concepts—clean HTML5 tags, CSS3 layouts, and basic
+              C++ variables, 1D arrays, loops, and conditions—to solve everyday student needs at NUTECH.
+            </p>
+            <div>
+              <a class="btn btn-primary" href="/pages/contact.html">Send Feedback</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -157,22 +122,23 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 class="footer-title">NUTECH Campus Companion</h3>
-          <p style="margin: 0; font-size: 0.9rem; max-width: 42ch;">
-            A first-semester university portal project created for NUTECH Islamabad students using HTML5, CSS3, and C++.
+          <h3>NUTECH Campus Companion</h3>
+          <p>
+            A first-semester Programming Fundamentals project built for NUTECH Islamabad students using
+            HTML5, CSS3, and Basic C++.
           </p>
         </div>
         <div>
-          <h3 class="footer-title">Portal Pages</h3>
+          <h3>Main Pages</h3>
           <ul class="footer-links">
             <li><a href="/index.html">Home</a></li>
             <li><a href="/pages/lost-found.html">Lost &amp; Found</a></li>
             <li><a href="/pages/scholarships.html">Scholarships</a></li>
-            <li><a href="/pages/societies.html">Student Societies</a></li>
+            <li><a href="/pages/societies.html">Societies</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Project &amp; Campus</h3>
+          <h3>Team &amp; Support</h3>
           <ul class="footer-links">
             <li><a href="/pages/team.html">Our Team</a></li>
             <li><a href="/pages/contact.html">Contact Us</a></li>
@@ -182,7 +148,7 @@
       </div>
       <div class="footer-bottom">
         <span>NUTECH Campus Companion &middot; BS Data Science (1st Semester)</span>
-        <span>HTML5 + CSS3 + C++ (&lt;fstream&gt;)</span>
+        <span>HTML5 + CSS3 + Basic C++</span>
       </div>
     </div>
   </footer>

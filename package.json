@@ -1,12 +1,12 @@
 {
   "name": "nutech-campus-companion",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "scripts": {
-    "dev": "g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion && ./cpp/campus_companion",
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
     "start": "./cpp/campus_companion",
-    "build": "if command -v g++ >/dev/null 2>&1; then g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion && ./cpp/campus_companion --export dist; elif [ -x ./cpp/campus_companion ]; then ./cpp/campus_companion --export dist; else mkdir -p dist/pages dist/images && cp index.html style.css dist/ && cp -r pages/* dist/pages/ && cp -r images/* dist/images/; fi",
+    "build": "rm -rf dist && mkdir -p dist/pages dist/images && cp index.html style.css dist/ && cp pages/*.html dist/pages/ && cp images/* dist/images/ && if command -v g++ >/dev/null 2>&1; then g++ -std=c++17 -Wall -Wextra cpp/main.cpp -o cpp/campus_companion; fi",
     "clean": "rm -rf cpp/campus_companion dist",
-    "lint": "g++ -std=c++17 -Wall -Wextra -fsyntax-only cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp"
+    "lint": "g++ -std=c++17 -Wall -Wextra -fsyntax-only cpp/main.cpp"
   }
 }

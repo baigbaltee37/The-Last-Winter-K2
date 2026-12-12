@@ -1,91 +1,71 @@
 # NUTECH Campus Companion
 
-**A First-Semester University Project — National University of Technology (NUTECH), Islamabad**  
-Developed by **BS Data Science (1st Semester)** students using **HTML5**, **CSS3**, and **C++** only.
+**Programming Fundamentals (1st Semester) Project — BS Data Science**  
+**National University of Technology (NUTECH), Islamabad**
 
 ---
 
-## 1. Simple Technologies Used
+## 1. Allowed Technologies Used
 
-- **HTML5**: Basic semantic tags (`<header>`, `<main>`, `<section>`, `<article>`, `<form>`, `<footer>`) with built-in field validation (`required`, `minlength`, `type="email"`, `type="date"`).
-- **CSS3**: Beginner-friendly CSS variables (`--navy`, `--royal-blue`, `--cyan`, `--orange`), Flexbox, CSS Grid, rounded cards, simple hover effects, and smooth CSS transitions.
-- **C++17**: Basic programming concepts taught in 1st semester:
-  - `struct` (`LostFoundItem`, `Scholarship`, `SocietyRegistration`)
-  - Arrays & `for`/`while` loops
-  - `if/else` & `switch` statements
-  - Modular functions across `.cpp` files
-  - `<fstream>` (`ifstream` and `ofstream`) to store permanent records in `.txt` files
+- **HTML5**: Page structure, navigation links, cards, tables, and input forms (`index.html`, `pages/*.html`).
+- **CSS3**: Single-color university theme (Dark Navy Blue `#142B4F`, White `#FFFFFF`, Very Light Blue `#F4F7FB`), Flexbox, Grid, simple hover effects, and responsive layout (`style.css`).
+- **Basic C++**: Console program (`cpp/main.cpp`) using ONLY:
+  - Variables and `cin` / `cout`
+  - `if`, `else if`, `else` conditions
+  - `for` and `while` loops
+  - One-dimensional (1D) arrays
 
-**Strictly Excluded**: No React, no JavaScript, no Bootstrap, no Tailwind, no Python, no PHP, no Node.js, and no SQL databases.
+No JavaScript, Python, PHP, SQL, React, Bootstrap, Tailwind, structs, functions (other than `main`), classes, pointers, file handling, vectors, templates, or socket/HTTP code are used in the project.
 
 ---
 
-## 2. Project File Structure
+## 2. Project Structure
 
 ```text
 nutech-campus-companion/
-├── index.html                  # Home page ("Your Campus. Your Community.")
-├── style.css                   # Commented CSS3 stylesheet (Navy, Royal Blue, Cyan, Orange)
+├── index.html               # Home page
+├── style.css                # Beginner-friendly CSS3 stylesheet
 ├── pages/
-│   ├── lost-found.html         # Lost & Found reporting forms + Search/Filter
-│   ├── scholarships.html       # Scholarship information cards + Filter
-│   ├── societies.html          # IEEE, Sports, Media & Literary cards + Registration form
-│   ├── team.html               # 6 BS Data Science (1st Semester) member cards
-│   └── contact.html            # Project overview + Contact form
-├── images/                     # Campus & society photos
+│   ├── lost-found.html      # Lost & Found reporting forms + sample records
+│   ├── scholarships.html    # Scholarship information cards
+│   ├── societies.html       # Societies cards, registration form & table
+│   ├── team.html            # About Our Team (6 BS Data Science members)
+│   └── contact.html         # Project info & Contact Us form
+├── images/                  # Campus and society images
 ├── cpp/
-│   ├── campus_companion.h      # Shared structs, constants & function declarations
-│   ├── main.cpp                # HTTP/CGI server, HTML template injection & CLI menu
-│   ├── lost_found.cpp          # Lost & Found file read/write & card rendering
-│   ├── scholarships.cpp        # Scholarship directory loader & search/filter
-│   ├── societies.cpp           # Society registrations, counts & contact form saver
-│   └── data/
-│       ├── lost_found.txt      # Saved Lost & Found records
-│       ├── scholarships.txt    # Editable Scholarship entries
-│       ├── societies.txt       # Saved Society registrations
-│       └── contact.txt         # Saved Contact messages
-└── README.md
+│   └── main.cpp             # Beginner C++ console program (arrays, loops, if/else)
+└── README.md                # Project guide and VS Code instructions
 ```
 
 ---
 
-## 3. How HTML5 Connects to C++ (Easy to Explain in Viva)
+## 3. How to Run in VS Code
 
-1. **Dynamic HTML Markers (`GET`)**:  
-   When you open a page (for example `/index.html` or `/pages/lost-found.html`), C++ reads the HTML file, reads the `.txt` records using `std::ifstream`, builds HTML cards/tables, and replaces comment placeholders like `<!--CPP_STATS-->` and `<!--CPP_LOST_FOUND_LIST-->`.
-2. **Saving Form Data (`POST`)**:  
-   When a student submits a form (`action="/cgi-bin/lost_found"`, `/cgi-bin/societies`, or `/cgi-bin/contact`), C++ reads the submitted text, validates required fields, appends a new line to the `.txt` file using `std::ofstream(..., std::ios::app)`, and redirects back with a confirmation banner.
-3. **Filtering Records (`GET`)**:  
-   Search bars send URL query parameters (such as `?search=calculator&category=Electronics`) that C++ filters inside a `for` loop without needing any JavaScript.
+### A. Run the HTML5 & CSS3 Website
+1. Open the project folder in **VS Code**.
+2. Install the **Live Server** extension in VS Code (or double-click `index.html` to open it in your browser).
+3. Right-click `index.html` and choose **Open with Live Server**.
+4. Browse **Home**, **Lost & Found**, **Scholarships**, **Societies**, **Our Team**, and **Contact Us**.
 
----
-
-## 4. How to Compile & Run in VS Code
-
-### Step 1: Compile with `g++`
-Open the VS Code terminal (`Ctrl + \``) inside the project folder and run:
-```bash
-g++ -std=c++17 -Wall -Wextra cpp/main.cpp cpp/lost_found.cpp cpp/scholarships.cpp cpp/societies.cpp -o cpp/campus_companion
-```
-
-### Step 2: Run the Website Server
-```bash
-./cpp/campus_companion
-```
-Open your browser and go to:
-```text
-http://localhost:3000
-```
-
-### Step 3: Optional Terminal CLI Mode
-To test the menu-driven `switch`-case C++ program directly in the terminal:
-```bash
-./cpp/campus_companion --cli
-```
+### B. Compile and Run the Basic C++ Console Program
+1. Open the terminal in VS Code (`Ctrl + \``).
+2. Compile `cpp/main.cpp`:
+   ```bash
+   g++ cpp/main.cpp -o campus_companion
+   ```
+3. Run the program:
+   - On Windows:
+     ```bash
+     campus_companion.exe
+     ```
+   - On Linux / macOS:
+     ```bash
+     ./campus_companion
+     ```
 
 ---
 
-## 5. Project Team (BS Data Science — 1st Semester, NUTECH Islamabad)
+## 4. Team Members (BS Data Science — 1st Semester)
 
 1. Muhammad Hanzala
 2. Maisam Abbas Baig
