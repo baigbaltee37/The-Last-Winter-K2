@@ -3,441 +3,222 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NUTECH Campus Companion — 3D Student Portal Prototype</title>
-  <meta name="description" content="Interactive 3D student-support platform prototype for NUTECH Islamabad featuring a 3D campus experience, Student Dashboard, Lost & Found, Scholarships, and Societies.">
-  <meta property="og:title" content="NUTECH Campus Companion — Interactive 3D Campus Platform">
-  <meta property="og:description" content="Your Campus, Your Opportunities, Your Community. Interactive 3D student support prototype for NUTECH Islamabad.">
-  <link rel="stylesheet" href="/style.css">
+  <title>NUTECH Campus Companion - Home</title>
+  <meta name="description" content="First Semester BS Data Science project for NUTECH Islamabad built with basic HTML5, CSS3, and simple C++ (conditions, loops, and arrays).">
+  <meta property="og:title" content="NUTECH Campus Companion">
+  <meta property="og:description" content="Centralized student portal for Lost &amp; Found, Scholarships, Societies, and Team information at NUTECH Islamabad.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- ANIMATED LOADING SCREEN -->
-  <div id="preloader" class="preloader" aria-hidden="true">
-    <div class="preloader-card">
-      <div class="preloader-crest">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-          <path d="M2 17l10 5 10-5"></path>
-          <path d="M2 12l10 5 10-5"></path>
-        </svg>
-      </div>
-      <div class="preloader-title">NUTECH Campus Companion</div>
-      <div class="preloader-sub">Initializing 3D Campus Environment</div>
-      <div class="preloader-bar"><span id="preloader-fill" class="preloader-fill"></span></div>
-    </div>
-  </div>
 
-  <!-- TOP SCROLL PROGRESS INDICATOR -->
-  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
-
-  <!-- STICKY NAVIGATION BAR (3-Zone Contract) -->
-  <header class="site-header" id="site-header">
-    <div class="container nav-inner">
-      <a class="brand-link" href="#hero" aria-label="NUTECH Campus Companion Home">
-        <span class="brand-emblem" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-            <path d="M2 17l10 5 10-5"></path>
-            <path d="M2 12l10 5 10-5"></path>
-          </svg>
-        </span>
-        <span class="brand-text">NUTECH Campus Companion</span>
+  <!-- Navigation Header -->
+  <header>
+    <div class="container nav-bar">
+      <a class="logo" href="index.html">
+        <span class="logo-box">N</span>
+        <span>NUTECH Campus Companion</span>
       </a>
 
-      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
-        <a class="nav-link active" href="#hero" data-section="hero">Home</a>
-        <a class="nav-link" href="#dashboard" data-section="dashboard">Dashboard</a>
-        <a class="nav-link" href="#lost-found" data-section="lost-found">Lost &amp; Found</a>
-        <a class="nav-link" href="#scholarships" data-section="scholarships">Scholarships</a>
-        <a class="nav-link" href="#societies" data-section="societies">Societies</a>
+      <nav>
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="pages/lost-found.html">Lost &amp; Found</a></li>
+          <li><a href="pages/scholarships.html">Scholarships</a></li>
+          <li><a href="pages/societies.html">Societies</a></li>
+          <li><a href="pages/team.html">Our Team</a></li>
+          <li><a href="pages/contact.html">Contact Us</a></li>
+        </ul>
       </nav>
-
-      <div class="nav-actions">
-        <button id="nav-report-btn" class="btn btn-primary btn-sm magnetic-btn" type="button">
-          Report Item
-        </button>
-        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-        </button>
-      </div>
     </div>
   </header>
 
   <main>
-    <!-- ======================================================================
-         1. HERO SECTION — INTERACTIVE 3D CAMPUS EXPERIENCE
-         ====================================================================== -->
-    <section id="hero" class="hero-section">
-      <!-- Dedicated 3D WebGL Canvas Mount -->
-      <div id="hero-3d-mount" class="hero-3d-mount" aria-hidden="true"></div>
-
-      <!-- Graceful Fallback Backdrop if WebGL Unavailable -->
-      <div id="hero-3d-fallback" class="hero-3d-fallback" hidden aria-hidden="true">
-        <img src="/images/hero-campus.jpg" referrerpolicy="no-referrer" alt="">
-      </div>
-
-      <!-- Contrast Scrim Behind Left Editorial Copy -->
-      <div class="hero-scrim" aria-hidden="true"></div>
-
-      <!-- Semantic DOM Hero Overlay -->
-      <div class="container hero-overlay">
-        <div class="hero-content">
-          <p class="hero-kicker reveal-hero">
-            National University of Technology (NUTECH), Islamabad &middot; Interactive 3D Prototype
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-flex">
+        <div class="hero-text-box">
+          <p class="hero-subtitle">National University of Technology (NUTECH), Islamabad</p>
+          <h1>Your Campus. Your Community.</h1>
+          <p>
+            Welcome to <strong>NUTECH Campus Companion</strong>, a centralized student portal created
+            by 1st-semester BS Data Science students. Report lost or found items, view scholarship
+            guides, and explore student societies.
           </p>
-          <h1 class="hero-title reveal-hero">
-            <span class="reveal-line">NUTECH Campus</span>
-            <span class="reveal-line accent-line">Companion</span>
-          </h1>
-          <p class="hero-tagline reveal-hero">
-            Your Campus, Your Opportunities, Your Community.
+          <div class="hero-buttons">
+            <a class="btn btn-white" href="pages/lost-found.html">Open Lost &amp; Found</a>
+            <a class="btn btn-outline-white" href="pages/scholarships.html">View Scholarships</a>
+          </div>
+        </div>
+
+        <div class="hero-img-box">
+          <img src="images/hero-campus.jpg" alt="NUTECH Campus Building">
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary Numbers Section -->
+    <section class="section-white">
+      <div class="container">
+        <div class="flex-row">
+          <div class="stat-box">
+            <div class="stat-number">6</div>
+            <div class="stat-label">Sample Lost &amp; Found Items</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">4</div>
+            <div class="stat-label">Scholarship Programs</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">4</div>
+            <div class="stat-label">Student Societies</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">6</div>
+            <div class="stat-label">Project Team Members</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Main Feature Cards -->
+    <section class="section-light">
+      <div class="container">
+        <div class="section-title">
+          <h2>Campus Support Sections</h2>
+          <p>Explore the main modules of our NUTECH Campus Companion website.</p>
+        </div>
+
+        <div class="flex-row">
+          <!-- Feature 1 -->
+          <div class="card-three">
+            <img class="card-image" src="images/campus-library.jpg" alt="NUTECH Central Library">
+            <div class="card-content">
+              <span class="card-label">Module 1</span>
+              <h3>Lost &amp; Found</h3>
+              <p>
+                View sample lost and found items on campus such as calculators, ID cards, chargers,
+                and notebooks, or fill out a report form.
+              </p>
+              <a class="btn btn-navy" href="pages/lost-found.html">Go to Lost &amp; Found</a>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="card-three">
+            <img class="card-image" src="images/nutech-campus.jpg" alt="NUTECH Academic Block">
+            <div class="card-content">
+              <span class="card-label">Module 2</span>
+              <h3>Scholarships</h3>
+              <p>
+                Read clear guides for NUTECH Merit &amp; Need-Based Aid, HEC Need-Based, PEEF, and
+                Government scholarship opportunities.
+              </p>
+              <a class="btn btn-navy" href="pages/scholarships.html">Go to Scholarships</a>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="card-three">
+            <img class="card-image" src="images/society-ieee.jpg" alt="IEEE Student Society">
+            <div class="card-content">
+              <span class="card-label">Module 3</span>
+              <h3>Student Societies</h3>
+              <p>
+                Discover IEEE Society, Sports Society, Media Society, and Literary Society, and
+                register your interest to join.
+              </p>
+              <a class="btn btn-navy" href="pages/societies.html">Go to Societies</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beginner C++ Logic Explanation -->
+    <section class="section-white">
+      <div class="container">
+        <div class="section-title">
+          <h2>How Our Simple C++ Program Works</h2>
+          <p>
+            Our Programming Fundamentals console program (<strong>cpp/main.cpp</strong>) uses only
+            first-semester C++ concepts to manage campus records.
           </p>
-          <p class="hero-desc reveal-hero">
-            A unified 3D student-support experience bringing campus Lost &amp; Found recovery,
-            scholarship discovery, and university society engagement into one interactive portal.
-          </p>
-
-          <div class="hero-cta-row reveal-hero">
-            <a href="#dashboard" id="hero-explore-btn" class="btn btn-primary magnetic-btn">
-              Explore Campus
-            </a>
-            <button type="button" id="hero-start-btn" class="btn btn-glass magnetic-btn">
-              Get Started
-            </button>
-          </div>
-
-          <div class="hero-meta-strip reveal-hero">
-            <span>Drag scene to inspect 3D campus</span>
-            <span aria-hidden="true">&middot;</span>
-            <span>Interactive sample dataset</span>
-            <span aria-hidden="true">&middot;</span>
-            <span>BS Data Science Prototype</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bottom-Center Collapsible 3D Camera Control Dock (Zero Center Occlusion) -->
-      <div id="scene-dock-wrap" class="scene-dock-wrap">
-        <button id="dock-toggle-btn" class="dock-toggle-btn" type="button" aria-expanded="true">
-          <span id="dock-toggle-label">Hide 3D Controls</span>
-        </button>
-        <div id="scene-dock" class="scene-dock" role="toolbar" aria-label="3D Camera Presets">
-          <button class="dock-btn active" type="button" data-preset="overview">Overview</button>
-          <button class="dock-btn" type="button" data-preset="campus">Campus Core</button>
-          <button class="dock-btn" type="button" data-preset="orbit">Aerial Orbit</button>
-          <span class="dock-divider" aria-hidden="true"></span>
-          <button id="auto-orbit-btn" class="dock-btn active" type="button" aria-pressed="true">Auto Orbit: On</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         2. INTERACTIVE STUDENT DASHBOARD
-         ====================================================================== -->
-    <section id="dashboard" class="section section-parallax">
-      <div class="ambient-glow glow-right" aria-hidden="true"></div>
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-kicker">Student Command Center &middot; Prototype Demo</span>
-            <h2 class="section-title">Interactive Campus Dashboard</h2>
-            <p class="section-subtitle">
-              Real-time overview powered by interactive sample data. Report items or join a society below
-              to see dashboard counters and recent activity update immediately.
-            </p>
-          </div>
-          <div class="segmented-tabs" role="tablist" aria-label="Dashboard Views">
-            <button class="seg-tab active" type="button" data-dash-tab="overview" role="tab" aria-selected="true">Overview</button>
-            <button class="seg-tab" type="button" data-dash-tab="activities" role="tab" aria-selected="false">Recent Activity</button>
-            <button class="seg-tab" type="button" data-dash-tab="announcements" role="tab" aria-selected="false">Announcements</button>
-          </div>
         </div>
 
-        <!-- Quick-Access 3D Tilt Metrics Grid -->
-        <div class="kpi-grid reveal">
-          <a href="#lost-found" class="glass-card kpi-card tilt-card">
-            <span class="kpi-label">Lost &amp; Found Reports</span>
-            <strong id="kpi-lf-total" class="kpi-value">6</strong>
-            <span id="kpi-lf-sub" class="kpi-sub">3 Lost &middot; 3 Found (Sample)</span>
-          </a>
+        <div class="flex-row">
+          <div class="card-two">
+            <div class="card-content">
+              <span class="card-label">C++ Concepts Used</span>
+              <h3>Beginner Programming Logic</h3>
+              <ul class="simple-list">
+                <li><strong>Variables &amp; Input/Output:</strong> Uses <code>cin</code>, <code>cout</code>, and <code>getline</code>.</li>
+                <li><strong>If / Else If / Else:</strong> Checks menu choices and item categories.</li>
+                <li><strong>Do-While Loop:</strong> Keeps the main menu running until Exit (7).</li>
+                <li><strong>For Loops:</strong> Prints and filters items stored inside arrays.</li>
+                <li><strong>Basic 1D Arrays:</strong> Stores item names, locations, and societies.</li>
+              </ul>
+            </div>
+          </div>
 
-          <a href="#scholarships" class="glass-card kpi-card tilt-card">
-            <span class="kpi-label">Scholarship Programs</span>
-            <strong id="kpi-schol-total" class="kpi-value">4</strong>
-            <span class="kpi-sub">Merit, Need &amp; Gov Guides</span>
-          </a>
+          <div class="card-two">
+            <div class="card-content">
+              <span class="card-label">Sample Code</span>
+              <h3>Loop &amp; Array Example</h3>
+              <div class="code-preview">
+do {
+    cout &lt;&lt; "Enter choice (1-7): ";
+    cin &gt;&gt; choice;
 
-          <a href="#societies" class="glass-card kpi-card tilt-card">
-            <span class="kpi-label">Active Societies</span>
-            <strong id="kpi-soc-total" class="kpi-value">4</strong>
-            <span id="kpi-soc-members" class="kpi-sub">540 interested members (Sample)</span>
-          </a>
-
-          <button type="button" id="kpi-quick-report" class="glass-card kpi-card tilt-card kpi-action-card">
-            <span class="kpi-label">Quick Campus Action</span>
-            <strong class="kpi-action-title">Report Item &rarr;</strong>
-            <span class="kpi-sub">Log a Lost or Found notice</span>
-          </button>
-        </div>
-
-        <!-- Dashboard Tab Panels -->
-        <div id="dash-panel-overview" class="dash-grid reveal">
-          <!-- Lost & Found Snapshot -->
-          <article class="glass-card panel-box tilt-card">
-            <div class="panel-head">
-              <div>
-                <span class="panel-kicker">Module 01</span>
-                <h3>Latest Lost &amp; Found</h3>
+    if (choice == 1) {
+        for (int i = 0; i &lt; totalItems; i++) {
+            cout &lt;&lt; itemType[i] &lt;&lt; ": "
+                 &lt;&lt; itemName[i] &lt;&lt; endl;
+        }
+    }
+} while (choice != 7);
               </div>
-              <a class="text-action" href="#lost-found">Open Directory &rarr;</a>
             </div>
-            <div id="dash-lf-preview" class="compact-list"></div>
-          </article>
-
-          <!-- Scholarship Snapshot -->
-          <article class="glass-card panel-box tilt-card">
-            <div class="panel-head">
-              <div>
-                <span class="panel-kicker">Module 02</span>
-                <h3>Featured Scholarships</h3>
-              </div>
-              <a class="text-action" href="#scholarships">Explore All &rarr;</a>
-            </div>
-            <div id="dash-schol-preview" class="compact-list"></div>
-          </article>
-
-          <!-- Recent Activities + Announcements Snapshot -->
-          <article class="glass-card panel-box tilt-card">
-            <div class="panel-head">
-              <div>
-                <span class="panel-kicker">Live Demo Feed</span>
-                <h3>Recent Activities &amp; Notices</h3>
-              </div>
-              <button class="text-action" type="button" data-dash-jump="announcements">All Notices &rarr;</button>
-            </div>
-            <div id="dash-activity-preview" class="compact-list"></div>
-          </article>
-        </div>
-
-        <div id="dash-panel-activities" class="glass-card panel-box reveal" hidden>
-          <div class="panel-head">
-            <div>
-              <span class="panel-kicker">Activity Stream</span>
-              <h3>Recent Campus Activities (Prototype Log)</h3>
-            </div>
-            <button id="dash-add-sample-btn" class="btn btn-glass btn-sm" type="button">Log Lost / Found</button>
-          </div>
-          <div id="dash-activities-full" class="compact-list"></div>
-        </div>
-
-        <div id="dash-panel-announcements" class="glass-card panel-box reveal" hidden>
-          <div class="panel-head">
-            <div>
-              <span class="panel-kicker">Campus Bulletins &middot; Sample Data</span>
-              <h3>Important Announcements</h3>
-            </div>
-            <span class="muted-meta">Prototype demonstration notices only</span>
-          </div>
-          <div id="dash-announcements-full" class="announcements-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         3. LOST & FOUND MODULE
-         ====================================================================== -->
-    <section id="lost-found" class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-kicker">Campus Recovery &middot; Sample Dataset</span>
-            <h2 class="section-title">Lost &amp; Found Hub</h2>
-            <p class="section-subtitle">
-              Search reported items, filter by category or status, inspect full location details,
-              or submit a new Lost or Found report.
-            </p>
-          </div>
-          <div class="header-actions">
-            <button id="open-lost-modal-btn" class="btn btn-primary btn-sm magnetic-btn" type="button">Report Lost Item</button>
-            <button id="open-found-modal-btn" class="btn btn-glass btn-sm magnetic-btn" type="button">Report Found Item</button>
           </div>
         </div>
-
-        <!-- Search & Filter Controls -->
-        <div class="filter-toolbar glass-card reveal">
-          <div class="search-wrap">
-            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input id="lf-search" class="search-input" type="search" placeholder="Search calculator, ID card, library, charger...">
-          </div>
-
-          <div class="segmented-tabs" id="lf-type-tabs" role="group" aria-label="Filter by Report Type">
-            <button class="seg-tab active" type="button" data-lf-type="All">All</button>
-            <button class="seg-tab" type="button" data-lf-type="Lost">Lost</button>
-            <button class="seg-tab" type="button" data-lf-type="Found">Found</button>
-          </div>
-
-          <div class="segmented-tabs" id="lf-cat-tabs" role="group" aria-label="Filter by Category">
-            <button class="seg-tab active" type="button" data-lf-cat="All">All Categories</button>
-            <button class="seg-tab" type="button" data-lf-cat="Electronics">Electronics</button>
-            <button class="seg-tab" type="button" data-lf-cat="ID Cards">ID Cards</button>
-            <button class="seg-tab" type="button" data-lf-cat="Books">Books</button>
-            <button class="seg-tab" type="button" data-lf-cat="Accessories">Accessories</button>
-          </div>
-        </div>
-
-        <!-- Dynamic Item Cards Grid -->
-        <div id="lf-grid" class="cards-grid reveal"></div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         4. SCHOLARSHIP DISCOVERY MODULE
-         ====================================================================== -->
-    <section id="scholarships" class="section section-parallax">
-      <div class="ambient-glow glow-left" aria-hidden="true"></div>
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-kicker">Financial Opportunities &middot; Sample Guide Data</span>
-            <h2 class="section-title">Scholarship Discovery</h2>
-            <p class="section-subtitle">
-              Browse sample university, government, merit, and need-based scholarship profiles. Always
-              verify active application dates on official university portals.
-            </p>
-          </div>
-        </div>
-
-        <!-- Search & Category Filter -->
-        <div class="filter-toolbar glass-card reveal">
-          <div class="search-wrap">
-            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input id="schol-search" class="search-input" type="search" placeholder="Search HEC, PEEF, NUTECH merit, tuition...">
-          </div>
-
-          <div class="segmented-tabs" id="schol-cat-tabs" role="group" aria-label="Filter Scholarships by Category">
-            <button class="seg-tab active" type="button" data-schol-cat="All">All Programs</button>
-            <button class="seg-tab" type="button" data-schol-cat="University Assistance">University</button>
-            <button class="seg-tab" type="button" data-schol-cat="Need-Based">Need-Based</button>
-            <button class="seg-tab" type="button" data-schol-cat="Merit-Based">Merit-Based</button>
-            <button class="seg-tab" type="button" data-schol-cat="Government">Government</button>
-          </div>
-        </div>
-
-        <!-- Scholarship Cards Grid -->
-        <div id="schol-grid" class="cards-grid-2 reveal"></div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         5. UNIVERSITY SOCIETIES DIRECTORY
-         ====================================================================== -->
-    <section id="societies" class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-kicker">Campus Community &middot; Sample Prototype Directory</span>
-            <h2 class="section-title">University Societies</h2>
-            <p class="section-subtitle">
-              Explore technical, athletic, creative media, and literary clubs at NUTECH. Inspect activities
-              or register your interest directly.
-            </p>
-          </div>
-        </div>
-
-        <div id="societies-grid" class="cards-grid-2 reveal"></div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         6. ABOUT PROJECT TEAM
-         ====================================================================== -->
-    <section id="team" class="section">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-kicker">BS Data Science &middot; 1st Semester, NUTECH Islamabad</span>
-            <h2 class="section-title">Student Creators</h2>
-            <p class="section-subtitle">
-              Prototype designed and engineered as a student campus-support platform initiative.
-            </p>
-          </div>
-        </div>
-
-        <div id="team-grid" class="team-grid reveal"></div>
       </div>
     </section>
   </main>
 
-  <!-- QUIET MIDNIGHT FOOTER -->
-  <footer class="site-footer">
+  <!-- Footer -->
+  <footer>
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3 class="footer-brand">NUTECH Campus Companion</h3>
-          <p class="footer-copy">
-            Interactive 3D student-support prototype for National University of Technology (NUTECH), Islamabad.
-            Built with HTML5, CSS3, JavaScript, and Three.js using sample demonstration data.
+      <div class="footer-row">
+        <div class="footer-col">
+          <h3>NUTECH Campus Companion</h3>
+          <p>
+            1st Semester BS Data Science project at National University of Technology (NUTECH),
+            Islamabad. Built with simple HTML5, CSS3, and C++.
           </p>
         </div>
-        <div>
-          <h4 class="footer-heading">Modules</h4>
-          <ul class="footer-links">
-            <li><a href="#hero">3D Campus Hero</a></li>
-            <li><a href="#dashboard">Interactive Dashboard</a></li>
-            <li><a href="#lost-found">Lost &amp; Found</a></li>
-            <li><a href="#scholarships">Scholarships</a></li>
-            <li><a href="#societies">Societies</a></li>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/lost-found.html">Lost &amp; Found</a></li>
+            <li><a href="pages/scholarships.html">Scholarships</a></li>
+            <li><a href="pages/societies.html">Societies</a></li>
           </ul>
         </div>
-        <div>
-          <h4 class="footer-heading">Prototype Info</h4>
-          <ul class="footer-links">
-            <li><a href="#team">Project Team</a></li>
-            <li><a href="https://nutech.edu.pk" target="_blank" rel="noopener noreferrer">Official NUTECH Site</a></li>
-            <li><button id="back-to-top-btn" class="footer-link-btn" type="button">Back to Top &uarr;</button></li>
+        <div class="footer-col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="pages/team.html">Our Team</a></li>
+            <li><a href="pages/contact.html">Contact Us</a></li>
+            <li><a href="https://nutech.edu.pk" target="_blank">NUTECH Website</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>NUTECH Campus Companion &middot; Prototype Demo (Sample Content Only)</span>
-        <span>Not an official live NUTECH database connection</span>
+        <span>NUTECH Campus Companion - BS Data Science (1st Semester)</span>
+        <span>HTML5, CSS3 &amp; Simple C++</span>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================
-       INTERACTIVE MODALS (LOST/FOUND FORM, ITEM DETAIL, SCHOLARSHIP, SOCIETY)
-       ======================================================================== -->
-  <div id="modal-backdrop" class="modal-backdrop" hidden aria-hidden="true">
-    <div class="modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <div class="modal-header">
-        <div>
-          <span id="modal-kicker" class="panel-kicker">Details</span>
-          <h3 id="modal-title" class="modal-title">Modal Title</h3>
-        </div>
-        <button id="modal-close-btn" class="modal-close-btn" type="button" aria-label="Close Modal">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div id="modal-body" class="modal-body"></div>
-    </div>
-  </div>
-
-  <!-- TOAST FEEDBACK NOTIFICATION -->
-  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-
-  <script type="module" src="/js/app.js"></script>
 </body>
 </html>

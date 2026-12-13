@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - NUTECH Campus Companion</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container nav-bar">
+      <a class="logo" href="../index.html">
+        <span class="logo-box">N</span>
+        <span>NUTECH Campus Companion</span>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="lost-found.html">Lost &amp; Found</a></li>
+          <li><a href="scholarships.html">Scholarships</a></li>
+          <li><a href="societies.html">Societies</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a class="active" href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>
+          Send a message to our project team or follow the instructions below to run the C++
+          Programming Fundamentals program.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Form & University Info -->
+    <section class="section-light">
+      <div class="container">
+        <div class="flex-row">
+          <!-- Contact Form -->
+          <div class="form-card">
+            <h3>Send a Message</h3>
+            <p>Have a question about Lost &amp; Found, Scholarships, or Societies?</p>
+            <form action="contact.html" method="get">
+              <div class="form-field">
+                <label for="sender-name">Your Full Name</label>
+                <input id="sender-name" type="text" required placeholder="e.g., Ali Raza">
+              </div>
+              <div class="form-field">
+                <label for="sender-email">University Email</label>
+                <input id="sender-email" type="email" required placeholder="name@student.nutech.edu.pk">
+              </div>
+              <div class="form-field">
+                <label for="msg-subject">Subject</label>
+                <input id="msg-subject" type="text" required placeholder="e.g., Lost &amp; Found Question">
+              </div>
+              <div class="form-field">
+                <label for="msg-body">Message</label>
+                <textarea id="msg-body" required placeholder="Write your message here..."></textarea>
+              </div>
+              <button class="btn btn-navy" type="submit">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Campus & C++ Compile Info -->
+          <div class="card-two">
+            <img class="card-image" src="../images/nutech-campus.jpg" alt="NUTECH Campus Islamabad">
+            <div class="card-content">
+              <span class="card-label">University Info</span>
+              <h3>National University of Technology (NUTECH)</h3>
+              <div class="info-box">
+                <strong>Address:</strong> Main IJP Road, Sector I-12, Islamabad, Pakistan<br>
+                <strong>Program:</strong> BS Data Science (1st Semester)<br>
+                <strong>Subject:</strong> Programming Fundamentals
+              </div>
+              <p>Compile and run the beginner C++ console program in your terminal:</p>
+              <div class="code-preview">
+g++ cpp/main.cpp -o campus_companion
+./campus_companion
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-col">
+          <h3>NUTECH Campus Companion</h3>
+          <p>1st Semester BS Data Science Project - NUTECH Islamabad.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="lost-found.html">Lost &amp; Found</a></li>
+            <li><a href="scholarships.html">Scholarships</a></li>
+            <li><a href="societies.html">Societies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>NUTECH Campus Companion - HTML5 &amp; CSS3</span>
+        <span>NUTECH Islamabad</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
