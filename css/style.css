@@ -181,12 +181,111 @@ nav a.active {
   color: #142B4F;
 }
 
-/* Real photo styling when user uncomments <img> tags */
+/* Real NUTECH Campus Photographs */
 .real-photo {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 6px;
   border: 1px solid #D9E1EC;
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  border: 2px solid #FFFFFF;
+}
+
+.card-photo {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid #D9E1EC;
+  margin-bottom: 14px;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid #D9E1EC;
+  margin-bottom: 10px;
+}
+
+.photo-top {
+  object-position: top center;
+}
+
+.feature-photo {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid #D9E1EC;
+  margin-bottom: 10px;
+}
+
+.photo-caption {
+  font-size: 13px;
+  color: #555555;
+  margin: 0;
+}
+
+.photo-card {
+  flex: 1;
+  min-width: 220px;
+  background-color: #FFFFFF;
+  border: 1px solid #D9E1EC;
+  border-radius: 6px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.photo-card:hover {
+  border-color: #142B4F;
+}
+
+.photo-card h3 {
+  font-size: 16px;
+  margin: 0 0 4px 0;
+}
+
+.photo-grid-two {
+  flex: 1 1 45%;
+  min-width: 260px;
+}
+
+.photo-grid-three {
+  flex: 1 1 28%;
+  min-width: 240px;
+}
+
+.photo-grid-four {
+  flex: 1 1 22%;
+  min-width: 210px;
+}
+
+.contact-photo {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid #D9E1EC;
+  margin-bottom: 16px;
 }
 
 /* Page Sections */
@@ -473,7 +572,17 @@ footer {
   color: #D9E1EC;
 }
 
-/* Basic Responsive Rule for Mobile Screens */
+/* Basic Responsive Rules for Tablet and Mobile Screens */
+@media (max-width: 992px) {
+  .photo-grid-four {
+    flex: 1 1 45%;
+  }
+
+  .photo-grid-three {
+    flex: 1 1 45%;
+  }
+}
+
 @media (max-width: 768px) {
   .header-row {
     flex-direction: column;
@@ -484,12 +593,27 @@ footer {
     font-size: 28px;
   }
 
+  .hero-photo {
+    height: 230px;
+  }
+
   .card-third,
   .card-half,
   .form-box,
   .stat-card,
-  .team-card {
+  .team-card,
+  .photo-card,
+  .photo-grid-two,
+  .photo-grid-three,
+  .photo-grid-four {
     width: 100%;
     flex: none;
+  }
+
+  .feature-photo,
+  .card-photo,
+  .gallery-photo,
+  .contact-photo {
+    height: 220px;
   }
 }

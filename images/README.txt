@@ -1,16 +1,41 @@
-REAL PHOTOGRAPHS FOLDER — NUTECH CAMPUS COMPANION
+NUTECH Campus Companion - Campus Photos Inventory
+==================================================
 
-Do NOT use AI-generated images.
-Drop genuine photographs inside this images/ folder using these exact filenames:
+All photographs in this folder are genuine user-provided NUTECH Islamabad
+images (zero AI-generated images, zero stock photos, zero duplicate files).
 
-1. images/campus.jpg           -> Real NUTECH Islamabad campus building photograph (Home page)
-2. images/ieee-society.jpg     -> Real tech/coding/robotics student activity photo (Societies page)
-3. images/sports-society.jpg   -> Real university sports activity photo (Societies page)
-4. images/media-society.jpg    -> Real student photography/media club activity photo (Societies page)
-5. images/literary-society.jpg -> Real debate/literary event photo (Societies page)
+Homepage (index.html):
+- nutech-admin-block.jpeg     (Hero - NUTECH & CTTI Admin Block, flags, robot monument)
+- campus-walkway.jpeg         (Campus Life - Academic building and walkway)
+- main-gate.jpeg              (Campus Life - Main entrance gate)
+- plantation-group.jpeg       (Campus Life - Plantation Drive group photo)
+- campus-refreshments.jpeg    (Campus Life - Student & faculty lobby gathering)
 
-Optional team photos (leave unused to keep simple initials):
-- images/member-1.jpg through images/member-6.jpg
+Lost & Found (pages/lost-found.html):
+- library-window.jpeg         (Central Library study area)
+- help-desk-review.jpeg       (Student help & coordination desk)
 
-After adding a photograph, open the matching HTML file, uncomment the <img> line,
-and remove the placeholder <div> box above it.
+Scholarships (pages/scholarships.html):
+- library-periodicals.jpeg    (Library periodicals & study space)
+- registration-desk.jpeg      (Document verification & registration desk)
+- faculty-guidance.jpeg       (Faculty guidance with parents/students)
+
+Societies (pages/societies.html):
+- tech-seminar-stage.jpeg     (IEEE Society - Tech seminar / auditorium screen)
+- auditorium-event.jpeg       (Media Society - Auditorium event)
+- student-qa-mic.jpeg         (Literary Society - Student Q&A on microphone)
+- students-plantation.jpeg    (Campus Activities - Students planting a sapling)
+- plantation-planting.jpeg    (Campus Activities - Green initiative)
+- nutech-podium-speaker.jpeg  (Campus Activities - Guest & faculty talk at podium)
+- auditorium-qa.jpeg          (Campus Activities - Interactive Q&A session)
+
+Our Team (pages/team.html):
+- auditorium-wide.jpeg        (NUTECH main auditorium community view)
+
+Contact Us (pages/contact.html):
+- main-gate-sign.jpeg         (NUTECH & CTTI entrance gate sign)
+
+Optional Future Addition:
+- sports-society.jpeg         (Not yet uploaded; add a real campus sports photo
+                               and display it in the Sports Society card on
+                               pages/societies.html)
