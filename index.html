@@ -4,21 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NUTECH Campus Companion - Home</title>
-  <meta name="description" content="First Semester BS Data Science project for NUTECH Islamabad built with basic HTML5, CSS3, and simple C++ (conditions, loops, and arrays).">
+  <meta name="description" content="Beginner-level university project for NUTECH Islamabad students featuring Lost & Found, Scholarships, Societies, Team, and Contact pages.">
   <meta property="og:title" content="NUTECH Campus Companion">
-  <meta property="og:description" content="Centralized student portal for Lost &amp; Found, Scholarships, Societies, and Team information at NUTECH Islamabad.">
-  <link rel="stylesheet" href="style.css">
+  <meta property="og:description" content="Your Campus. Your Community. A BS Data Science 1st Semester project built with basic HTML5, CSS3, and C++.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Navigation Header -->
   <header>
-    <div class="container nav-bar">
-      <a class="logo" href="index.html">
-        <span class="logo-box">N</span>
-        <span>NUTECH Campus Companion</span>
-      </a>
-
+    <div class="container header-row">
+      <a class="logo-text" href="index.html">NUTECH Campus Companion</a>
       <nav>
         <ul>
           <li><a class="active" href="index.html">Home</a></li>
@@ -33,150 +28,143 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
     <section class="hero">
-      <div class="container hero-flex">
-        <div class="hero-text-box">
-          <p class="hero-subtitle">National University of Technology (NUTECH), Islamabad</p>
+      <div class="container hero-row">
+        <div class="hero-text">
           <h1>Your Campus. Your Community.</h1>
           <p>
-            Welcome to <strong>NUTECH Campus Companion</strong>, a centralized student portal created
-            by 1st-semester BS Data Science students. Report lost or found items, view scholarship
-            guides, and explore student societies.
+            Welcome to NUTECH Campus Companion, a student-support website created by 1st-semester
+            BS Data Science students at the National University of Technology (NUTECH), Islamabad.
+            Use this simple portal to explore Lost &amp; Found records, scholarship information,
+            and campus societies.
           </p>
-          <div class="hero-buttons">
-            <a class="btn btn-white" href="pages/lost-found.html">Open Lost &amp; Found</a>
-            <a class="btn btn-outline-white" href="pages/scholarships.html">View Scholarships</a>
-          </div>
+          <a class="btn btn-white" href="pages/lost-found.html">Open Lost &amp; Found</a>
         </div>
 
-        <div class="hero-img-box">
-          <img src="images/hero-campus.jpg" alt="NUTECH Campus Building">
+        <div class="hero-media">
+          <!-- Replace this placeholder box by placing a real NUTECH photo at images/campus.jpg
+               and uncommenting the <img> line below:
+          <img class="real-photo" src="images/campus.jpg" alt="NUTECH Islamabad Campus Building">
+          -->
+          <div class="photo-box">
+            <p>
+              <b>Genuine Campus Photo Placeholder</b><br>
+              Add an official NUTECH Islamabad campus photo at:<br>
+              <code>images/campus.jpg</code>
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Summary Numbers Section -->
     <section class="section-white">
       <div class="container">
-        <div class="flex-row">
-          <div class="stat-box">
-            <div class="stat-number">6</div>
-            <div class="stat-label">Sample Lost &amp; Found Items</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-number">4</div>
-            <div class="stat-label">Scholarship Programs</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-number">4</div>
-            <div class="stat-label">Student Societies</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-number">6</div>
-            <div class="stat-label">Project Team Members</div>
-          </div>
-        </div>
-      </div>
-    </section>
+        <h2>Main Features</h2>
+        <p>Browse the three core sections of our campus companion website.</p>
 
-    <!-- Three Main Feature Cards -->
-    <section class="section-light">
-      <div class="container">
-        <div class="section-title">
-          <h2>Campus Support Sections</h2>
-          <p>Explore the main modules of our NUTECH Campus Companion website.</p>
-        </div>
-
-        <div class="flex-row">
-          <!-- Feature 1 -->
-          <div class="card-three">
-            <img class="card-image" src="images/campus-library.jpg" alt="NUTECH Central Library">
-            <div class="card-content">
-              <span class="card-label">Module 1</span>
-              <h3>Lost &amp; Found</h3>
-              <p>
-                View sample lost and found items on campus such as calculators, ID cards, chargers,
-                and notebooks, or fill out a report form.
-              </p>
-              <a class="btn btn-navy" href="pages/lost-found.html">Go to Lost &amp; Found</a>
-            </div>
+        <div class="card-row">
+          <div class="card-third">
+            <h3>Lost &amp; Found</h3>
+            <p>
+              View sample lost and found records, check the summary table, and review simple HTML
+              forms for reporting missing or found campus items.
+            </p>
+            <a class="btn" href="pages/lost-found.html">Visit Lost &amp; Found</a>
           </div>
 
-          <!-- Feature 2 -->
-          <div class="card-three">
-            <img class="card-image" src="images/nutech-campus.jpg" alt="NUTECH Academic Block">
-            <div class="card-content">
-              <span class="card-label">Module 2</span>
-              <h3>Scholarships</h3>
-              <p>
-                Read clear guides for NUTECH Merit &amp; Need-Based Aid, HEC Need-Based, PEEF, and
-                Government scholarship opportunities.
-              </p>
-              <a class="btn btn-navy" href="pages/scholarships.html">Go to Scholarships</a>
-            </div>
+          <div class="card-third">
+            <h3>Scholarships</h3>
+            <p>
+              Read short summaries for NUTECH financial assistance, HEC Need-Based, PEEF, and
+              government undergraduate scholarships with links to official portals.
+            </p>
+            <a class="btn" href="pages/scholarships.html">View Scholarships</a>
           </div>
 
-          <!-- Feature 3 -->
-          <div class="card-three">
-            <img class="card-image" src="images/society-ieee.jpg" alt="IEEE Student Society">
-            <div class="card-content">
-              <span class="card-label">Module 3</span>
-              <h3>Student Societies</h3>
-              <p>
-                Discover IEEE Society, Sports Society, Media Society, and Literary Society, and
-                register your interest to join.
-              </p>
-              <a class="btn btn-navy" href="pages/societies.html">Go to Societies</a>
-            </div>
+          <div class="card-third">
+            <h3>Student Societies</h3>
+            <p>
+              Learn about the IEEE Society, Sports Society, Media Society, and Literary Society,
+              including main activities and a simple registration form.
+            </p>
+            <a class="btn" href="pages/societies.html">Explore Societies</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Beginner C++ Logic Explanation -->
-    <section class="section-white">
+    <section class="section-blue">
       <div class="container">
-        <div class="section-title">
-          <h2>How Our Simple C++ Program Works</h2>
-          <p>
-            Our Programming Fundamentals console program (<strong>cpp/main.cpp</strong>) uses only
-            first-semester C++ concepts to manage campus records.
-          </p>
-        </div>
+        <h2>Project Statistics (Sample Summary)</h2>
+        <p>Simple overview of the content included in this student project.</p>
 
-        <div class="flex-row">
-          <div class="card-two">
-            <div class="card-content">
-              <span class="card-label">C++ Concepts Used</span>
-              <h3>Beginner Programming Logic</h3>
-              <ul class="simple-list">
-                <li><strong>Variables &amp; Input/Output:</strong> Uses <code>cin</code>, <code>cout</code>, and <code>getline</code>.</li>
-                <li><strong>If / Else If / Else:</strong> Checks menu choices and item categories.</li>
-                <li><strong>Do-While Loop:</strong> Keeps the main menu running until Exit (7).</li>
-                <li><strong>For Loops:</strong> Prints and filters items stored inside arrays.</li>
-                <li><strong>Basic 1D Arrays:</strong> Stores item names, locations, and societies.</li>
-              </ul>
+        <div class="card-row">
+          <div class="stat-card">
+            <div class="stat-number">6</div>
+            <p>Website Pages</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">4</div>
+            <p>Sample Lost &amp; Found Items</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">4</div>
+            <p>Scholarship Guides</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">4</div>
+            <p>Student Societies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-grey">
+      <div class="container">
+        <h2>Our Team</h2>
+        <p>Built by BS Data Science (1st Semester) students at NUTECH Islamabad.</p>
+
+        <div class="card-row">
+          <div class="team-card">
+            <div class="initials">MH</div>
+            <div>
+              <h3>Muhammad Hanzala</h3>
+              <p class="team-role">BS Data Science &ndash; 1st Semester</p>
             </div>
           </div>
-
-          <div class="card-two">
-            <div class="card-content">
-              <span class="card-label">Sample Code</span>
-              <h3>Loop &amp; Array Example</h3>
-              <div class="code-preview">
-do {
-    cout &lt;&lt; "Enter choice (1-7): ";
-    cin &gt;&gt; choice;
-
-    if (choice == 1) {
-        for (int i = 0; i &lt; totalItems; i++) {
-            cout &lt;&lt; itemType[i] &lt;&lt; ": "
-                 &lt;&lt; itemName[i] &lt;&lt; endl;
-        }
-    }
-} while (choice != 7);
-              </div>
+          <div class="team-card">
+            <div class="initials">MB</div>
+            <div>
+              <h3>Maisam Abbas Baig</h3>
+              <p class="team-role">BS Data Science &ndash; 1st Semester</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="initials">HR</div>
+            <div>
+              <h3>Hassan Rehman</h3>
+              <p class="team-role">BS Data Science &ndash; 1st Semester</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="initials">AR</div>
+            <div>
+              <h3>Ahmed Raza</h3>
+              <p class="team-role">BS Data Science &ndash; 1st Semester</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="initials">AR</div>
+            <div>
+              <h3>Abdur Rehman</h3>
+              <p class="team-role">BS Data Science &ndash; 1st Semester</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="initials">MT</div>
+            <div>
+              <h3>Muhammad Taha Mirza</h3>
+              <p class="team-role">BS Data Science &ndash; 1st Semester</p>
             </div>
           </div>
         </div>
@@ -184,15 +172,14 @@ do {
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-row">
         <div class="footer-col">
           <h3>NUTECH Campus Companion</h3>
           <p>
-            1st Semester BS Data Science project at National University of Technology (NUTECH),
-            Islamabad. Built with simple HTML5, CSS3, and C++.
+            1st Semester Programming Fundamentals project by BS Data Science students at the
+            National University of Technology (NUTECH), Islamabad.
           </p>
         </div>
         <div class="footer-col">
@@ -209,13 +196,12 @@ do {
           <ul>
             <li><a href="pages/team.html">Our Team</a></li>
             <li><a href="pages/contact.html">Contact Us</a></li>
-            <li><a href="https://nutech.edu.pk" target="_blank">NUTECH Website</a></li>
+            <li><a href="https://nutech.edu.pk" target="_blank">Official NUTECH Site</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>NUTECH Campus Companion - BS Data Science (1st Semester)</span>
-        <span>HTML5, CSS3 &amp; Simple C++</span>
+        <p>NUTECH Campus Companion &mdash; Basic HTML5, CSS3 &amp; C++ Project</p>
       </div>
     </div>
   </footer>

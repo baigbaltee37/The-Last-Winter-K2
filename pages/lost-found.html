@@ -4,18 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lost &amp; Found - NUTECH Campus Companion</title>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-  <!-- Navigation Header -->
   <header>
-    <div class="container nav-bar">
-      <a class="logo" href="../index.html">
-        <span class="logo-box">N</span>
-        <span>NUTECH Campus Companion</span>
-      </a>
-
+    <div class="container header-row">
+      <a class="logo-text" href="../index.html">NUTECH Campus Companion</a>
       <nav>
         <ul>
           <li><a href="../index.html">Home</a></li>
@@ -30,281 +25,190 @@
   </header>
 
   <main>
-    <!-- Page Header -->
-    <section class="page-header">
+    <section class="page-banner">
       <div class="container">
-        <h1>Lost &amp; Found Hub</h1>
-        <p>
-          Report lost belongings or submit found items using the basic HTML forms below, and view
-          sample records stored in our C++ 1D arrays.
-        </p>
+        <h1>Lost &amp; Found</h1>
+        <p>Report lost or found belongings and view sample campus records below.</p>
       </div>
     </section>
 
-    <!-- Lost & Found Forms -->
-    <section class="section-light">
+    <section class="section-grey">
       <div class="container">
         <div class="note-box">
-          <strong>How This Works:</strong> These HTML forms collect item details using standard
-          HTML5 validation. In our C++ console program (<code>cpp/main.cpp</code>, Option 2),
-          new items are saved into 1D arrays using <code>if/else</code> and loops.
+          <b>Important Project Note:</b> This HTML/CSS page shows the user interface only. HTML forms
+          do <b>not</b> automatically save data into C++ arrays. To add and filter records using
+          arrays, loops, and conditions, compile and run <code>cpp/main.cpp</code> in a terminal.
         </div>
 
-        <div class="flex-row">
-          <!-- Report Lost Item Form -->
-          <div class="form-card">
-            <h3>Report a Lost Item</h3>
-            <p>Enter details of the item you lost on campus.</p>
+        <div class="card-row">
+          <div class="form-box">
+            <h2>Report Lost Item</h2>
+            <p>Use this form to demonstrate reporting a misplaced item on campus.</p>
             <form action="lost-found.html" method="get">
-              <div class="form-field">
-                <label for="lost-name">Item Name</label>
-                <input id="lost-name" type="text" required placeholder="e.g., Casio Scientific Calculator">
-              </div>
-              <div class="form-field">
-                <label for="lost-category">Category</label>
-                <select id="lost-category" required>
-                  <option value="">Select Category</option>
-                  <option value="Electronics">Electronics</option>
-                  <option value="ID Cards">ID Cards</option>
-                  <option value="Books">Books</option>
-                  <option value="Accessories">Accessories</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label for="lost-location">Campus Location</label>
-                <input id="lost-location" type="text" required placeholder="e.g., Academic Block A - Room 204">
-              </div>
-              <div class="form-field">
-                <label for="lost-student">Your Name</label>
-                <input id="lost-student" type="text" required placeholder="e.g., Hamza Tariq">
-              </div>
-              <div class="form-field">
-                <label for="lost-contact">Contact Email or Phone</label>
-                <input id="lost-contact" type="text" required placeholder="e.g., student@nutech.edu.pk">
-              </div>
-              <div class="form-field">
-                <label for="lost-desc">Description</label>
-                <textarea id="lost-desc" required placeholder="Write color, brand, or extra details..."></textarea>
-              </div>
-              <button class="btn btn-navy" type="submit">Submit Lost Item</button>
+              <label for="lost-item-name">Item Name</label>
+              <input id="lost-item-name" name="lost-item-name" type="text" required placeholder="Example: Casio Scientific Calculator">
+
+              <label for="lost-category">Item Category</label>
+              <select id="lost-category" name="lost-category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="ID Card">ID Card</option>
+                <option value="Books">Books</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <label for="lost-location">Campus Location</label>
+              <input id="lost-location" name="lost-location" type="text" required placeholder="Example: Block A - Room 204">
+
+              <label for="lost-student">Student Name</label>
+              <input id="lost-student" name="lost-student" type="text" required placeholder="Example: Hamza Tariq">
+
+              <label for="lost-contact">Contact Details</label>
+              <input id="lost-contact" name="lost-contact" type="text" required placeholder="Phone or email">
+
+              <label for="lost-description">Description</label>
+              <textarea id="lost-description" name="lost-description" required placeholder="Color, brand, or extra details"></textarea>
+
+              <button class="btn" type="submit">Submit Lost Report</button>
             </form>
           </div>
 
-          <!-- Report Found Item Form -->
-          <div class="form-card">
-            <h3>Report a Found Item</h3>
-            <p>Enter details of an item you found so the owner can claim it.</p>
+          <div class="form-box">
+            <h2>Report Found Item</h2>
+            <p>Use this form to demonstrate reporting a found belonging on campus.</p>
             <form action="lost-found.html" method="get">
-              <div class="form-field">
-                <label for="found-name">Item Name</label>
-                <input id="found-name" type="text" required placeholder="e.g., NUTECH Student ID Card">
-              </div>
-              <div class="form-field">
-                <label for="found-category">Category</label>
-                <select id="found-category" required>
-                  <option value="">Select Category</option>
-                  <option value="Electronics">Electronics</option>
-                  <option value="ID Cards">ID Cards</option>
-                  <option value="Books">Books</option>
-                  <option value="Accessories">Accessories</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label for="found-location">Where Found</label>
-                <input id="found-location" type="text" required placeholder="e.g., Central Library Entrance">
-              </div>
-              <div class="form-field">
-                <label for="found-student">Your Name</label>
-                <input id="found-student" type="text" required placeholder="e.g., Ayesha Siddiqui">
-              </div>
-              <div class="form-field">
-                <label for="found-contact">Pickup Desk or Contact</label>
-                <input id="found-contact" type="text" required placeholder="e.g., Student Affairs Desk">
-              </div>
-              <div class="form-field">
-                <label for="found-desc">Description</label>
-                <textarea id="found-desc" required placeholder="Where can the owner collect it?"></textarea>
-              </div>
-              <button class="btn btn-navy" type="submit">Submit Found Item</button>
+              <label for="found-item-name">Item Name</label>
+              <input id="found-item-name" name="found-item-name" type="text" required placeholder="Example: Student ID Card">
+
+              <label for="found-category">Item Category</label>
+              <select id="found-category" name="found-category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="ID Card">ID Card</option>
+                <option value="Books">Books</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <label for="found-location">Campus Location</label>
+              <input id="found-location" name="found-location" type="text" required placeholder="Example: Central Library">
+
+              <label for="found-student">Student Name</label>
+              <input id="found-student" name="found-student" type="text" required placeholder="Example: Ayesha Siddiqui">
+
+              <label for="found-contact">Contact Details</label>
+              <input id="found-contact" name="found-contact" type="text" required placeholder="Student Affairs Desk or phone">
+
+              <label for="found-description">Description</label>
+              <textarea id="found-description" name="found-description" required placeholder="Where the item can be collected"></textarea>
+
+              <button class="btn" type="submit">Submit Found Report</button>
             </form>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sample Lost & Found Cards -->
     <section class="section-white">
       <div class="container">
-        <div class="section-title">
-          <h2>Sample Lost &amp; Found Items</h2>
-          <p>6 sample campus records matching our C++ 1D arrays in <strong>cpp/main.cpp</strong>.</p>
-        </div>
+        <h2>Sample Lost &amp; Found Records</h2>
+        <p>These sample entries match the initial 1D array values in <code>cpp/main.cpp</code>.</p>
 
-        <div class="flex-row">
-          <div class="card-three">
-            <img class="card-image" src="../images/hero-campus.jpg" alt="Academic Block A">
-            <div class="card-content">
-              <span class="card-label">Lost - Electronics</span>
-              <h3>Casio Scientific Calculator</h3>
-              <p>Black scientific calculator inside a grey pouch with a NUTECH sticker.</p>
-              <div class="info-box">
-                <strong>Location:</strong> Academic Block A - Room 204<br>
-                <strong>Student:</strong> Hamza Tariq
-              </div>
-            </div>
+        <div class="card-row">
+          <div class="card-half">
+            <h3>Lost: Casio Scientific Calculator</h3>
+            <p><b>Category:</b> Electronics | <b>Location:</b> Block A - Room 204</p>
+            <p><b>Student:</b> Hamza Tariq | <b>Contact:</b> Sample Contact 1</p>
+            <p>Black scientific calculator inside a grey zip pouch.</p>
           </div>
 
-          <div class="card-three">
-            <img class="card-image" src="../images/campus-library.jpg" alt="Central Library">
-            <div class="card-content">
-              <span class="card-label">Found - ID Cards</span>
-              <h3>NUTECH Student ID Card</h3>
-              <p>Undergraduate student ID card found near the library stairs.</p>
-              <div class="info-box">
-                <strong>Location:</strong> Central Library Entrance<br>
-                <strong>Student:</strong> Ayesha Siddiqui
-              </div>
-            </div>
+          <div class="card-half">
+            <h3>Found: Student ID Card</h3>
+            <p><b>Category:</b> ID Card | <b>Location:</b> Central Library</p>
+            <p><b>Student:</b> Ayesha Siddiqui | <b>Contact:</b> Student Affairs Desk</p>
+            <p>Found near the library entrance and handed over to Student Affairs.</p>
           </div>
 
-          <div class="card-three">
-            <img class="card-image" src="../images/campus-ieee.jpg" alt="Computer Lab 2">
-            <div class="card-content">
-              <span class="card-label">Lost - Electronics</span>
-              <h3>HP USB-C Laptop Charger</h3>
-              <p>Black 65W laptop charger left under the third-row desk in Computer Lab 2.</p>
-              <div class="info-box">
-                <strong>Location:</strong> Computer Lab 2 - Block B<br>
-                <strong>Student:</strong> Usman Farooq
-              </div>
-            </div>
+          <div class="card-half">
+            <h3>Lost: Laptop Charger</h3>
+            <p><b>Category:</b> Electronics | <b>Location:</b> Computer Lab 2</p>
+            <p><b>Student:</b> Usman Farooq | <b>Contact:</b> Sample Contact 2</p>
+            <p>Black laptop power adapter left near the third-row desk.</p>
           </div>
 
-          <div class="card-three">
-            <img class="card-image" src="../images/campus-library.jpg" alt="Calculus Notebook">
-            <div class="card-content">
-              <span class="card-label">Found - Books</span>
-              <h3>Blue Spiral Calculus Notebook</h3>
-              <p>Handwritten Calculus lecture notes left on Table 4 in the cafeteria.</p>
-              <div class="info-box">
-                <strong>Location:</strong> Main Cafeteria - Table 4<br>
-                <strong>Student:</strong> Zainab Noor
-              </div>
-            </div>
-          </div>
-
-          <div class="card-three">
-            <img class="card-image" src="../images/nutech-campus.jpg" alt="Engineering Workshop">
-            <div class="card-content">
-              <span class="card-label">Lost - Accessories</span>
-              <h3>Navy Insulated Water Bottle</h3>
-              <p>Dark navy steel water flask left outside Gate 2 after morning workshop.</p>
-              <div class="info-box">
-                <strong>Location:</strong> Engineering Workshop - Gate 2<br>
-                <strong>Student:</strong> Salman Khalid
-              </div>
-            </div>
-          </div>
-
-          <div class="card-three">
-            <img class="card-image" src="../images/campus-ieee.jpg" alt="Academic Block B">
-            <div class="card-content">
-              <span class="card-label">Found - Electronics</span>
-              <h3>Black Wireless Mouse</h3>
-              <p>Wireless mouse with USB receiver stored inside the battery slot.</p>
-              <div class="info-box">
-                <strong>Location:</strong> Academic Block B - Lab 1<br>
-                <strong>Student:</strong> Bilal Ahmed
-              </div>
-            </div>
+          <div class="card-half">
+            <h3>Found: Calculus Notebook</h3>
+            <p><b>Category:</b> Books | <b>Location:</b> Main Cafeteria</p>
+            <p><b>Student:</b> Zainab Noor | <b>Contact:</b> Sample Contact 3</p>
+            <p>Blue spiral notebook with handwritten Calculus lecture notes.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- HTML Table View -->
-    <section class="section-light">
+    <section class="section-blue">
       <div class="container">
-        <div class="section-title">
-          <h2>Lost &amp; Found Records Table</h2>
-          <p>Table view of all 6 sample items stored in the parallel arrays.</p>
-        </div>
-
-        <div class="table-box">
+        <h2>Simple Records Table (Sample Data)</h2>
+        <div class="table-scroll">
           <table>
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Type</th>
-                <th>Item Name</th>
-                <th>Category</th>
-                <th>Location</th>
-                <th>Student</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>1</td>
-                <td>Lost</td>
-                <td>Casio Scientific Calculator</td>
-                <td>Electronics</td>
-                <td>Academic Block A - Room 204</td>
-                <td>Hamza Tariq</td>
-              </tr>
-              <tr>
-                <td>2</td>
-                <td>Found</td>
-                <td>NUTECH Student ID Card</td>
-                <td>ID Cards</td>
-                <td>Central Library Entrance</td>
-                <td>Ayesha Siddiqui</td>
-              </tr>
-              <tr>
-                <td>3</td>
-                <td>Lost</td>
-                <td>HP USB-C Laptop Charger</td>
-                <td>Electronics</td>
-                <td>Computer Lab 2 - Block B</td>
-                <td>Usman Farooq</td>
-              </tr>
-              <tr>
-                <td>4</td>
-                <td>Found</td>
-                <td>Blue Spiral Calculus Notebook</td>
-                <td>Books</td>
-                <td>Main Cafeteria - Table 4</td>
-                <td>Zainab Noor</td>
-              </tr>
-              <tr>
-                <td>5</td>
-                <td>Lost</td>
-                <td>Navy Insulated Water Bottle</td>
-                <td>Accessories</td>
-                <td>Engineering Workshop - Gate 2</td>
-                <td>Salman Khalid</td>
-              </tr>
-              <tr>
-                <td>6</td>
-                <td>Found</td>
-                <td>Black Wireless Mouse</td>
-                <td>Electronics</td>
-                <td>Academic Block B - Lab 1</td>
-                <td>Bilal Ahmed</td>
-              </tr>
-            </tbody>
+            <tr>
+              <th>#</th>
+              <th>Status</th>
+              <th>Item Name</th>
+              <th>Category</th>
+              <th>Location</th>
+              <th>Student</th>
+              <th>Contact</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>Lost</td>
+              <td>Casio Scientific Calculator</td>
+              <td>Electronics</td>
+              <td>Block A - Room 204</td>
+              <td>Hamza Tariq</td>
+              <td>Sample Contact 1</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Found</td>
+              <td>Student ID Card</td>
+              <td>ID Card</td>
+              <td>Central Library</td>
+              <td>Ayesha Siddiqui</td>
+              <td>Student Affairs Desk</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Lost</td>
+              <td>Laptop Charger</td>
+              <td>Electronics</td>
+              <td>Computer Lab 2</td>
+              <td>Usman Farooq</td>
+              <td>Sample Contact 2</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Found</td>
+              <td>Calculus Notebook</td>
+              <td>Books</td>
+              <td>Main Cafeteria</td>
+              <td>Zainab Noor</td>
+              <td>Sample Contact 3</td>
+            </tr>
           </table>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-row">
         <div class="footer-col">
           <h3>NUTECH Campus Companion</h3>
-          <p>1st Semester BS Data Science Project - NUTECH Islamabad.</p>
+          <p>BS Data Science (1st Semester) &ndash; NUTECH Islamabad.</p>
         </div>
         <div class="footer-col">
           <h4>Pages</h4>
@@ -324,8 +228,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>NUTECH Campus Companion - HTML5 &amp; CSS3</span>
-        <span>Sample Campus Data</span>
+        <p>NUTECH Campus Companion &mdash; Sample Data Only</p>
       </div>
     </div>
   </footer>

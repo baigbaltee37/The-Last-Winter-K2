@@ -5,9 +5,9 @@
   "scripts": {
     "dev": "vite --port 3000 --host 0.0.0.0",
     "start": "vite preview --port 3000 --host 0.0.0.0",
-    "build": "rm -rf dist && mkdir -p dist/pages dist/images && cp index.html dist/ && cp style.css dist/ && cp pages/*.html dist/pages/ && cp images/* dist/images/ && (g++ -std=c++17 cpp/main.cpp -o dist/campus_companion || true)",
+    "build": "rm -rf dist && mkdir -p dist/pages dist/css dist/images && cp index.html dist/ && cp pages/*.html dist/pages/ && cp css/style.css dist/css/ && (cp images/* dist/images/ 2>/dev/null || true) && (g++ -std=c++17 cpp/main.cpp -o dist/campus_companion || true)",
     "clean": "rm -rf dist",
-    "lint": "g++ -std=c++17 -fsyntax-only cpp/main.cpp && node -e \"const fs=require('fs'); ['index.html','style.css','pages/lost-found.html','pages/scholarships.html','pages/societies.html','pages/team.html','pages/contact.html','cpp/main.cpp'].forEach(f=>{if(!fs.existsSync(f)) throw new Error('Missing '+f)}); console.log('HTML5, CSS3, and C++ files verified.');\""
+    "lint": "g++ -std=c++17 -Wall -Wextra -fsyntax-only cpp/main.cpp && node -e \"const fs=require('fs'); ['index.html','css/style.css','pages/lost-found.html','pages/scholarships.html','pages/societies.html','pages/team.html','pages/contact.html','cpp/main.cpp'].forEach(f=>{if(!fs.existsSync(f)) throw new Error('Missing '+f)}); console.log('All project files verified.');\""
   },
   "dependencies": {
     "vite": "^8.4.2"

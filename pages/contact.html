@@ -4,18 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us - NUTECH Campus Companion</title>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-  <!-- Navigation Header -->
   <header>
-    <div class="container nav-bar">
-      <a class="logo" href="../index.html">
-        <span class="logo-box">N</span>
-        <span>NUTECH Campus Companion</span>
-      </a>
-
+    <div class="container header-row">
+      <a class="logo-text" href="../index.html">NUTECH Campus Companion</a>
       <nav>
         <ul>
           <li><a href="../index.html">Home</a></li>
@@ -30,76 +25,73 @@
   </header>
 
   <main>
-    <!-- Page Header -->
-    <section class="page-header">
+    <section class="page-banner">
       <div class="container">
         <h1>Contact Us</h1>
-        <p>
-          Send a message to our project team or follow the instructions below to run the C++
-          Programming Fundamentals program.
-        </p>
+        <p>University information, project details, and a simple contact form.</p>
       </div>
     </section>
 
-    <!-- Contact Form & University Info -->
-    <section class="section-light">
+    <section class="section-grey">
       <div class="container">
-        <div class="flex-row">
-          <!-- Contact Form -->
-          <div class="form-card">
-            <h3>Send a Message</h3>
-            <p>Have a question about Lost &amp; Found, Scholarships, or Societies?</p>
+        <div class="note-box">
+          <b>Note:</b> This contact form is a simple HTML interface demonstration. It does not send
+          emails or connect to a backend server or database.
+        </div>
+
+        <div class="card-row">
+          <div class="form-box">
+            <h2>Send a Message</h2>
             <form action="contact.html" method="get">
-              <div class="form-field">
-                <label for="sender-name">Your Full Name</label>
-                <input id="sender-name" type="text" required placeholder="e.g., Ali Raza">
-              </div>
-              <div class="form-field">
-                <label for="sender-email">University Email</label>
-                <input id="sender-email" type="email" required placeholder="name@student.nutech.edu.pk">
-              </div>
-              <div class="form-field">
-                <label for="msg-subject">Subject</label>
-                <input id="msg-subject" type="text" required placeholder="e.g., Lost &amp; Found Question">
-              </div>
-              <div class="form-field">
-                <label for="msg-body">Message</label>
-                <textarea id="msg-body" required placeholder="Write your message here..."></textarea>
-              </div>
-              <button class="btn btn-navy" type="submit">Send Message</button>
+              <label for="contact-name">Your Name</label>
+              <input id="contact-name" name="contact-name" type="text" required placeholder="Enter your name">
+
+              <label for="contact-email">Your Email</label>
+              <input id="contact-email" name="contact-email" type="email" required placeholder="you@example.com">
+
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="contact-subject" type="text" required placeholder="Example: Project Question">
+
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="contact-message" required placeholder="Write your message here"></textarea>
+
+              <button class="btn" type="submit">Send Message</button>
             </form>
           </div>
 
-          <!-- Campus & C++ Compile Info -->
-          <div class="card-two">
-            <img class="card-image" src="../images/nutech-campus.jpg" alt="NUTECH Campus Islamabad">
-            <div class="card-content">
-              <span class="card-label">University Info</span>
-              <h3>National University of Technology (NUTECH)</h3>
-              <div class="info-box">
-                <strong>Address:</strong> Main IJP Road, Sector I-12, Islamabad, Pakistan<br>
-                <strong>Program:</strong> BS Data Science (1st Semester)<br>
-                <strong>Subject:</strong> Programming Fundamentals
-              </div>
-              <p>Compile and run the beginner C++ console program in your terminal:</p>
-              <div class="code-preview">
-g++ cpp/main.cpp -o campus_companion
-./campus_companion
-              </div>
-            </div>
+          <div class="card-half">
+            <h2>NUTECH University Information</h2>
+            <ul class="info-list">
+              <li><b>University:</b> National University of Technology (NUTECH)</li>
+              <li><b>Address:</b> Karnal Sher Khan Shaheed Road (IJP Road), Sector I-12, Islamabad, Pakistan</li>
+              <li><b>Phone:</b> +92 51 5476809</li>
+              <li><b>Email:</b> info@nutech.edu.pk</li>
+              <li><b>Website:</b> <a class="plain-link" href="https://nutech.edu.pk" target="_blank">https://nutech.edu.pk</a></li>
+            </ul>
+
+            <h3>Project Information</h3>
+            <ul class="info-list">
+              <li><b>Project Name:</b> NUTECH Campus Companion</li>
+              <li><b>Program:</b> BS Data Science &ndash; 1st Semester</li>
+              <li><b>Course:</b> Programming Fundamentals</li>
+              <li><b>C++ File:</b> <code>cpp/main.cpp</code> (runs separately in console)</li>
+            </ul>
+
+            <h3>How to Run C++ Program</h3>
+            <p><code>g++ cpp/main.cpp -o campus_companion</code></p>
+            <p><code>./campus_companion</code> (or <code>campus_companion.exe</code> on Windows)</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-row">
         <div class="footer-col">
           <h3>NUTECH Campus Companion</h3>
-          <p>1st Semester BS Data Science Project - NUTECH Islamabad.</p>
+          <p>BS Data Science (1st Semester) &ndash; NUTECH Islamabad.</p>
         </div>
         <div class="footer-col">
           <h4>Pages</h4>
@@ -119,8 +111,7 @@ g++ cpp/main.cpp -o campus_companion
         </div>
       </div>
       <div class="footer-bottom">
-        <span>NUTECH Campus Companion - HTML5 &amp; CSS3</span>
-        <span>NUTECH Islamabad</span>
+        <p>NUTECH Campus Companion &mdash; National University of Technology, Islamabad</p>
       </div>
     </div>
   </footer>

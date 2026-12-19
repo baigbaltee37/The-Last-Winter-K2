@@ -4,18 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Societies - NUTECH Campus Companion</title>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-  <!-- Navigation Header -->
   <header>
-    <div class="container nav-bar">
-      <a class="logo" href="../index.html">
-        <span class="logo-box">N</span>
-        <span>NUTECH Campus Companion</span>
-      </a>
-
+    <div class="container header-row">
+      <a class="logo-text" href="../index.html">NUTECH Campus Companion</a>
       <nav>
         <ul>
           <li><a href="../index.html">Home</a></li>
@@ -30,191 +25,131 @@
   </header>
 
   <main>
-    <!-- Page Header -->
-    <section class="page-header">
+    <section class="page-banner">
       <div class="container">
         <h1>University Societies</h1>
-        <p>
-          Explore student clubs at NUTECH Islamabad for coding, sports, creative media, and
-          literary debating.
-        </p>
+        <p>Explore student clubs, main activities, and a simple sample registration form.</p>
       </div>
     </section>
 
-    <!-- Society Cards -->
     <section class="section-white">
       <div class="container">
-        <div class="section-title">
-          <h2>Campus Societies Directory</h2>
-          <p>Matching the 4 societies in <code>societyNames[]</code> inside <strong>cpp/main.cpp</strong>.</p>
-        </div>
-
-        <div class="flex-row">
-          <div class="card-two">
-            <img class="card-image" src="../images/society-ieee.jpg" alt="IEEE Society">
-            <div class="card-content">
-              <span class="card-label">Technical Club</span>
-              <h3>IEEE Society</h3>
-              <p>
-                Organizes C++ coding workshops, Data Science study circles, robotics demos, and
-                technical seminars.
-              </p>
-              <ul class="simple-list">
-                <li>Weekly C++ &amp; Data Science Practice</li>
-                <li>Robotics &amp; Hardware Demos</li>
-                <li>Inter-University Hackathons</li>
-              </ul>
-              <a class="btn btn-navy" href="#register-form">Register Interest</a>
+        <div class="card-row">
+          <div class="card-half">
+            <!-- Place a real photo at images/ieee-society.jpg and uncomment:
+            <img class="real-photo" src="../images/ieee-society.jpg" alt="Students in IEEE technical workshop">
+            -->
+            <div class="photo-box photo-box-small">
+              <p><b>Real Photo Placeholder</b><br>Add: <code>images/ieee-society.jpg</code></p>
             </div>
+            <h2>IEEE Society</h2>
+            <p>Focuses on computing, programming, electronics, and technical skill building.</p>
+            <p><b>Main Activities:</b></p>
+            <ul class="info-list">
+              <li>Coding workshops and problem-solving sessions</li>
+              <li>Robotics and hardware project demonstrations</li>
+              <li>Tech seminars and student competitions</li>
+            </ul>
           </div>
 
-          <div class="card-two">
-            <img class="card-image" src="../images/society-sports.jpg" alt="Sports Society">
-            <div class="card-content">
-              <span class="card-label">Athletics</span>
-              <h3>Sports Society</h3>
-              <p>
-                Manages inter-departmental cricket, futsal, volleyball, badminton, and the annual
-                NUTECH Sports Gala.
-              </p>
-              <ul class="simple-list">
-                <li>Inter-Departmental Futsal &amp; Cricket</li>
-                <li>Badminton &amp; Table Tennis Tournaments</li>
-                <li>Campus Team Tryouts</li>
-              </ul>
-              <a class="btn btn-navy" href="#register-form">Register Interest</a>
+          <div class="card-half">
+            <!-- Place a real photo at images/sports-society.jpg and uncomment:
+            <img class="real-photo" src="../images/sports-society.jpg" alt="University sports match">
+            -->
+            <div class="photo-box photo-box-small">
+              <p><b>Real Photo Placeholder</b><br>Add: <code>images/sports-society.jpg</code></p>
             </div>
+            <h2>Sports Society</h2>
+            <p>Promotes campus fitness, teamwork, and friendly inter-departmental competitions.</p>
+            <p><b>Main Activities:</b></p>
+            <ul class="info-list">
+              <li>Cricket, futsal, and volleyball matches</li>
+              <li>Badminton and table tennis tournaments</li>
+              <li>Annual campus sports events and tryouts</li>
+            </ul>
           </div>
 
-          <div class="card-two">
-            <img class="card-image" src="../images/society-media.jpg" alt="Media Society">
-            <div class="card-content">
-              <span class="card-label">Creative Media</span>
-              <h3>Media Society</h3>
-              <p>
-                Covers university events through photography, videography, graphic design, and
-                campus newsletters.
-              </p>
-              <ul class="simple-list">
-                <li>Official Event Photography</li>
-                <li>Graphic Design &amp; Campus Media</li>
-                <li>Video Editing Workshops</li>
-              </ul>
-              <a class="btn btn-navy" href="#register-form">Register Interest</a>
+          <div class="card-half">
+            <!-- Place a real photo at images/media-society.jpg and uncomment:
+            <img class="real-photo" src="../images/media-society.jpg" alt="Student photography and media activity">
+            -->
+            <div class="photo-box photo-box-small">
+              <p><b>Real Photo Placeholder</b><br>Add: <code>images/media-society.jpg</code></p>
             </div>
+            <h2>Media Society</h2>
+            <p>Covers university events through photography, videography, and creative design.</p>
+            <p><b>Main Activities:</b></p>
+            <ul class="info-list">
+              <li>Official campus event photography</li>
+              <li>Video editing and short highlight reels</li>
+              <li>Graphic design for posters and announcements</li>
+            </ul>
           </div>
 
-          <div class="card-two">
-            <img class="card-image" src="../images/society-literary.jpg" alt="Literary Society">
-            <div class="card-content">
-              <span class="card-label">Debates &amp; Writing</span>
-              <h3>Literary Society</h3>
-              <p>
-                Encourages parliamentary debating, Urdu and English creative writing, poetry, and
-                public speaking.
-              </p>
-              <ul class="simple-list">
-                <li>Parliamentary Debates &amp; Declamation</li>
-                <li>Campus Magazine Essays &amp; Poetry</li>
-                <li>Public Speaking Practice</li>
-              </ul>
-              <a class="btn btn-navy" href="#register-form">Register Interest</a>
+          <div class="card-half">
+            <!-- Place a real photo at images/literary-society.jpg and uncomment:
+            <img class="real-photo" src="../images/literary-society.jpg" alt="Students participating in a debate event">
+            -->
+            <div class="photo-box photo-box-small">
+              <p><b>Real Photo Placeholder</b><br>Add: <code>images/literary-society.jpg</code></p>
             </div>
+            <h2>Literary Society</h2>
+            <p>Builds public speaking confidence, debating skills, and creative writing talent.</p>
+            <p><b>Main Activities:</b></p>
+            <ul class="info-list">
+              <li>Debates and declamation competitions</li>
+              <li>Urdu and English essay writing and poetry</li>
+              <li>Presentation and communication practice</li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Registrations Table and Form -->
-    <section id="register-form" class="section-light">
+    <section class="section-grey">
       <div class="container">
-        <div class="section-title">
-          <h2>Sample Registrations &amp; Interest Form</h2>
-          <p>View sample society registrations and submit your own interest using the HTML form.</p>
+        <div class="note-box">
+          <b>Note:</b> This registration form demonstrates simple HTML input fields only and does
+          not send or store data automatically in a database or C++ program.
         </div>
 
-        <div class="flex-row">
-          <div class="card-two">
-            <div class="card-content">
-              <h3>Current Sample Registrations</h3>
-              <p>Data matching <code>regStudent[]</code> and <code>regSociety[]</code> in <code>cpp/main.cpp</code>.</p>
-              <div class="table-box">
-                <table>
-                  <thead>
-                    <tr>
-                      <th>Student</th>
-                      <th>Roll No</th>
-                      <th>Society</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Muhammad Ali</td>
-                      <td>NUTECH-24-DS-012</td>
-                      <td>IEEE Society</td>
-                    </tr>
-                    <tr>
-                      <td>Saad Mahmood</td>
-                      <td>NUTECH-24-CS-041</td>
-                      <td>Sports Society</td>
-                    </tr>
-                    <tr>
-                      <td>Fatima Zahra</td>
-                      <td>NUTECH-24-AI-009</td>
-                      <td>Media Society</td>
-                    </tr>
-                    <tr>
-                      <td>Usama Khan</td>
-                      <td>NUTECH-24-EE-027</td>
-                      <td>Literary Society</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
+        <div class="form-box">
+          <h2>Simple Society Registration Form</h2>
+          <form action="societies.html" method="get">
+            <label for="reg-name">Student Name</label>
+            <input id="reg-name" name="reg-name" type="text" required placeholder="Enter your full name">
 
-          <div class="form-card">
-            <h3>Register Interest in a Society</h3>
-            <p>Fill out this form to show interest in joining a student society.</p>
-            <form action="societies.html" method="get">
-              <div class="form-field">
-                <label for="soc-name">Select Society</label>
-                <select id="soc-name" required>
-                  <option value="">Choose a Society</option>
-                  <option value="IEEE Society">IEEE Society</option>
-                  <option value="Sports Society">Sports Society</option>
-                  <option value="Media Society">Media Society</option>
-                  <option value="Literary Society">Literary Society</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label for="stu-name">Your Full Name</label>
-                <input id="stu-name" type="text" required placeholder="e.g., Muhammad Hanzala">
-              </div>
-              <div class="form-field">
-                <label for="stu-roll">Roll Number</label>
-                <input id="stu-roll" type="text" required placeholder="e.g., NUTECH-24-DS-015">
-              </div>
-              <div class="form-field">
-                <label for="stu-interest">Area of Interest</label>
-                <input id="stu-interest" type="text" required placeholder="e.g., Robotics, Debates, Futsal">
-              </div>
-              <button class="btn btn-navy" type="submit">Submit Interest</button>
-            </form>
-          </div>
+            <label for="reg-roll">Roll Number / Student ID</label>
+            <input id="reg-roll" name="reg-roll" type="text" required placeholder="Example: NUTECH-24-DS-001">
+
+            <label for="reg-dept">Department &amp; Semester</label>
+            <input id="reg-dept" name="reg-dept" type="text" required placeholder="Example: BS Data Science - 1st Semester">
+
+            <label for="reg-society">Select Society</label>
+            <select id="reg-society" name="reg-society" required>
+              <option value="">Choose a Society</option>
+              <option value="IEEE Society">IEEE Society</option>
+              <option value="Sports Society">Sports Society</option>
+              <option value="Media Society">Media Society</option>
+              <option value="Literary Society">Literary Society</option>
+            </select>
+
+            <label for="reg-reason">Why do you want to join?</label>
+            <textarea id="reg-reason" name="reg-reason" placeholder="Write a short note about your interests"></textarea>
+
+            <button class="btn" type="submit">Submit Registration</button>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-row">
         <div class="footer-col">
           <h3>NUTECH Campus Companion</h3>
-          <p>1st Semester BS Data Science Project - NUTECH Islamabad.</p>
+          <p>BS Data Science (1st Semester) &ndash; NUTECH Islamabad.</p>
         </div>
         <div class="footer-col">
           <h4>Pages</h4>
@@ -234,8 +169,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>NUTECH Campus Companion - HTML5 &amp; CSS3</span>
-        <span>Sample Society Directory</span>
+        <p>NUTECH Campus Companion &mdash; Official clubs managed via NUTECH OSA</p>
       </div>
     </div>
   </footer>
